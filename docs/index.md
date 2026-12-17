@@ -46,15 +46,15 @@ title: 한시 운율 계량 시범 분석 — 당·송 근체시의 평측과 �
 
 ## 다이어그램
 
-![갈림길마다 다른 쪽으로도 다시 재고 본선을 골랐다](figures/widgets/decision_graph.svg)
+![분석 결정 분기와 재측정](figures/widgets/decision_graph.svg)
 
 *분석 결정의 갈림길 · 본선과 다시 잰 곁가지*
 
-![평측 하나로는 칠언율시·오언율시에서만 왕조가 갈리고 압운 묶음은 세 시체 모두에서 왕조를 가른다](figures/widgets/example_diagram.svg)
+![시체·자질 묶음별 왕조 판별](figures/widgets/example_diagram.svg)
 
 *본보기: 그림 2를 다이어그램으로 · 시체 3 × 자질 묶음 4*
 
-![全唐詩·全宋詩 31만 수에서 시체별 근체 표본까지](figures/widgets/data_flow.svg)
+![근체 표본 구축 과정](figures/widgets/data_flow.svg)
 
 *자료 흐름 · 원천에서 시체별 근체 표본까지 다섯 단계*
 

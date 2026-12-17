@@ -37,17 +37,13 @@ for r, f in FORM.items():
             new = re.sub(r"fill=\{(ink|quiet)\}", "fill={%s}" % ("ink" if v["p"] < ALPHA else "quiet"), old)
             new = re.sub(r">[^<]*</text>$", f">{nm} {v['obs']:.3f} · 우연 {v['base']:.3f}</text>", new)
             rep(old, new)
-# 제목: 그림 2와 같은 규칙
-FL = list(FORM.values())
-pz = [f for f in FL if A[f]["bundles"]["평측만"]["왕조"]["p"] < ALPHA]
-rh = [f for f in FL if any(A[f]["bundles"][b]["왕조"]["p"] < ALPHA for b in ("압운 규범 3종만", "30운 분포만"))]
-t1 = "평측 하나로는 " + ("어느 시체에서도 왕조가 갈리지 않고," if not pz else "세 시체 모두에서 왕조가 갈리고," if len(pz) == 3 else "·".join(pz) + "에서만 왕조가 갈리고,")
-t2 = "압운 묶음은 " + ("세 시체 모두에서 왕조를 가른다" if len(rh) == 3 else ("·".join(rh) + "에서만 왕조를 가른다") if rh else "왕조를 가르지 못한다")
+# 제목: 결과를 문장으로 풀지 않고 한자어 명사형 한 줄로 둔다(2026-12-17 사용자 지시). 둘째 줄은 비운다.
+t1, t2 = "시체·자질 묶음별 왕조 판별", ""
 m1 = re.search(r"<tspan data-claude-text-id='title-1'[^>]*>[^<]*</tspan>", code).group(0)
 m2 = re.search(r"<tspan data-claude-text-id='title-2'[^>]*>[^<]*</tspan>", code).group(0)
-rep(m1, re.sub(r">[^<]*</tspan>$", f">{t1}</tspan>", m1))
-rep(m2, re.sub(r">[^<]*</tspan>$", f">{t2}</tspan>", m2))
+if m1 != re.sub(r">[^<]*</tspan>$", f">{t1}</tspan>", m1): rep(m1, re.sub(r">[^<]*</tspan>$", f">{t1}</tspan>", m1))
+if m2 != re.sub(r">[^<]*</tspan>$", f">{t2}</tspan>", m2): rep(m2, re.sub(r">[^<]*</tspan>$", f">{t2}</tspan>", m2))
 al = re.search(r"aria-label='[^']*'", code).group(0)
-rep(al, f"aria-label='{t1.rstrip(',')} {t2}'")
+if al != f"aria-label='{t1}'": rep(al, f"aria-label='{t1}'")
 json.dump(edits, open(sys.argv[3], "w", encoding="utf-8"), ensure_ascii=False)
 print("edits", len(edits)); print(t1, t2)
