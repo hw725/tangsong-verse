@@ -1,9 +1,9 @@
 """판정 키 가운데 지금 작품 자리와 짝이 없는 것의 작자·작품 분포(읽기 전용)."""
 import sys, json, collections, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-S1 = HERE.parents[2] / "prosody_run_final6_s1"
+S1 = pathlib.Path(__import__("os").environ.get("RUN1", HERE.parents[3] / "runs" / "rn_s1"))  # 2026-12-17: 저장소 runs/ 의 실행(RUN1)
 sys.path.insert(0, str(S1 / "code"))
-from poem_core import load_poems, BASE_CFG
+from lib_core import load_poems, BASE_CFG
 J = BASE_CFG["judged"]
 SILING = ["徐照", "徐璣", "翁卷", "趙師秀"]
 EXTRA = {**{a: ("x", "송") for a in SILING}, "賈島": ("x", "당"), "周弼": ("x", "송"), "許棐": ("x", "송")}

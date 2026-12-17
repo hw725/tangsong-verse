@@ -28,11 +28,14 @@
 ### 이름·폴더 정리(사용자 지시, 같은 날)
 - code 스크립트 41개를 단계 접두어 체계로 바꿨다: `lib_`(공통), `judge_`(판정 문항·실행·합치기), `calc_`(본 계산), `pailu_`(배율), `check_`(점검), `fig_`(그림), `doc_`(원고), `run_`(실행기). 옛 이름 대응: `docs/records/code_rename_20261217.tsv`. 출력 파일·폴더 이름은 원고가 읽으므로 그대로다.
 - 원고는 `docs/manuscript.md`(판 번호는 git 이력이 맡는다). 그림 자리를 `FIG:이름`에서 `figures/이름`으로 바꿔 GitHub에서 보이게 했고, 사슬이 원고가 쓰는 그림을 `docs/figures/`로 복사한다.
-- 아티팩트 반영 도구는 `tools/artifact/`로 분리했다. 옛 prosody 경로를 가리키므로 쓰기 전에 경로를 고쳐야 한다.
+- 아티팩트 반영 도구는 `tools/artifact/`로 분리했다.
 - 안 쓰는 것은 휴지통으로 보냈다: `legacy/` 전체(옛 스크립트·로그·실험 산출), `judge/archive/`(사슬 밖 판정 기록), 옛 원고 초안·옛 원고 판. 원고·리뷰 요약·결정 기록에서 인용한 곳이 없고 사슬도 읽지 않는다. 첫 커밋(a5655cf)에 있어 되살릴 수 있다. `docs/records/`는 원고 숫자가 기대는 결정 근거라 남겼다.
 - 검증: 두 벌 결정성 3,699개 같음. final6b와 3,696개 같고 다른 4개는 `fig_poem` 그림 4장이다. 출처 문구만 옛 이름으로 되돌려 그리면 바이트가 같아, 차이가 문구뿐임을 확인했다. 원고 차이는 그림 경로 줄 9곳뿐이다.
 
-### 남은 일
-- 새 위치에서 사슬 두 벌 실행. 다른 세션의 CPU 작업이 끝난 뒤에 실행하고, 실행 전에 시간을 알린다. 이어서 `prosody_run_final6_s1`과 바이트 대조, 원고 대조(허용 차이 4곳).
-- git init과 첫 커밋(비밀 값·대용량 검사 뒤). 원격 생성과 푸시는 따로 묻는다.
-- 옛 판 정리, `inventory_poem*` 4폴더 처리, 라이선스·README·DATA_SOURCES.
+### 아티팩트·웹 문서(사용자 지시, 같은 날)
+- 아티팩트 도구 경로: 자료 지도 집계(`tools/artifact/inventory/`)는 `runs/`의 두 벌(`RUN1`·`RUN2`, 기본 `rn_s1`·`rn_s2`)과 `lib_core`를 읽는다. `run_inventory.sh`로 다시 세었고 집계 숫자는 앞 판과 같다. 다른 것은 두 벌 대조 기록의 파일 목록 4항목(실행마다 이름이 바뀌는 캐시, 첫 벌에만 남는 효과 비교·사슬 로그)이다. 자료 지도 표 스크립트는 `datamap_table.py`·`datamap_bundles.py`·`datamap_section.py`로 이름을 바꾸고 `docs/datamap/`을 읽고 쓴다. 게시본과 쓸모가 끝난 `fill_figs.py`·`make_payload.py`·`payload_56xk.json`은 휴지통.
+- 아티팩트(Claude 문서 56xk) 수정: 그림 2～5를 새 이름 그림(출처 문구가 새 스크립트 이름)으로 교체, 옛 경로를 적은 본문 4문단을 새 저장소 경로로 고침, 「리뷰용 요약」 탭을 산점도·그래프·위젯·자료 출처만 모은 구성으로 바꿈(넣은 원고와 내보낸 게시본의 글 줄 차이 0).
+- 위젯 3개(결정 그래프·본보기·자료 흐름)의 게시본 코드를 `tools/artifact/widgets/`에 두었다. 읽기 결과의 바이트 수로 빠진 글자가 없음을 확인했다. 저장소에 있던 결정 그래프 사본은 12-17 수정 전 판이라 바꿨다.
+- 웹 문서(GitHub Pages)는 아티팩트를 따른다: `docs/article.md`는 본문 탭 내보내기, `docs/index.md`는 요약 탭과 같은 구성. 위젯은 게시본 코드를 React로 그린 정적 SVG(`docs/figures/widgets/`)이고, 페이지에서는 SVG를 문서 안으로 옮겨 글꼴과 색 토큰을 페이지 것으로 쓴다. 색 토큰 값은 Claude 문서 밝은 테마에 맞춘 근삿값이다(화면에서 잰 값이 아님).
+- 글꼴: 기본 Pretendard GOV Variable(전체 글리프 woff2). 한자(\p{Han}, 간체 포함)는 Google Fonts의 Noto Sans KR→SC→TC 순으로 1pt 작게. KR만으로는 문서 한자 598종 가운데 87자(주로 간체)가 빠져 SC·TC를 덧붙였고, 셋을 합치면 빠진 글자 0이다. 처음 준비한 Spoqa Han Sans Neo·Sarasa는 쓰지 않아 휴지통.
+- 옛 리뷰용 요약 사본(`docs/review_summary.md`)은 아티팩트 요약 탭이 바뀌어 휴지통.

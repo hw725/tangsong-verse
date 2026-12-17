@@ -1,5 +1,5 @@
 """자료 지도 「묶음별 자료」 표와 그 아래 목록(markdown)을 최종 결과 집계에서 만든다(2026-12-17).
-사용: python build_datamap_bundles_final5.py <inventory 폴더> <출력 md>
+사용: python tools/artifact/datamap_bundles.py <inventory 폴더> <출력 md>
 수치는 inventory 폴더의 poem_flow_data.json(periods)과 poem_summary.json에서만 읽는다."""
 import json, sys, pathlib
 INV, OUT = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2])

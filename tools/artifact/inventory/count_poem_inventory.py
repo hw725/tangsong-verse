@@ -1,17 +1,16 @@
-"""운문 1단계 자료 집계(읽기 전용). 최종 실행 결과 prosody_run_final6_s1 의 code/ 를 그대로 불러 세고,
+"""운문 1단계 자료 집계(읽기 전용). 실행 결과 runs/<RUN1> 의 code/ 를 그대로 불러 세고,
 결과를 이 폴더의 poem_counts_raw.json 에 쓴다. 결과 폴더에는 아무것도 쓰지 않는다(python -B 로 pyc도 막는다).
 사용: <venv python> -I -B -X utf8 count_poem_inventory.py
 """
 import sys, json, glob, re, collections, hashlib, pathlib, time
 HERE = pathlib.Path(__file__).resolve().parent
-WORK = HERE.parents[2]                      # work-20261201
-S1 = WORK / "prosody_run_final6_s1"; S2 = WORK / "prosody_run_final6_s2"
+S1 = pathlib.Path(__import__("os").environ.get("RUN1", HERE.parents[3] / "runs" / "rn_s1")); S2 = pathlib.Path(__import__("os").environ.get("RUN2", HERE.parents[3] / "runs" / "rn_s2"))  # 2026-12-17: 저장소 runs/ 의 두 벌
 sys.path.insert(0, str(S1 / "code"))
 import regex
 HAN = regex.compile(r"\p{Han}")
 t0 = time.time()
-import poem_core as pc
-from poem_core import (load_poems, measure, jinti, jinti_meter, dn_full, BASE_CFG, canon, GY, PS, pz, NOTE, SPLIT, CP,
+import lib_core as pc
+from lib_core import (load_poems, measure, jinti, jinti_meter, dn_full, BASE_CFG, canon, GY, PS, pz, NOTE, SPLIT, CP,
                        PERIODS, POETS, PERIOD_OF, DYN, CELL, GUSHI, line_tones, TH_MAIN)
 OUT = {}
 def log(*a): print(f"[{time.time()-t0:6.0f}s]", *a, flush=True)

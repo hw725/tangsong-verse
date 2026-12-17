@@ -1,0 +1,59 @@
+<!-- 글꼴 정책(2026-10-01): 기본 Pretendard GOV Variable(Google Fonts에 없어 전체 글리프 woff2를 싣는다).
+     한자(\p{Han}, 간체 포함)는 Noto Sans CJK(Google Fonts의 Noto Sans KR→SC→TC 순, 글자 범위별 조각)로 1pt 작게. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&family=Noto+Sans+SC:wght@400;600;700&family=Noto+Sans+TC:wght@400;600;700&display=swap">
+<style>
+@font-face { font-family: "Pretendard GOV Variable"; src: url("{{ '/assets/fonts/PretendardGOVVariable.woff2' | relative_url }}") format("woff2"); font-weight: 45 920; font-display: swap; }
+:root {
+  --cds-text-primary: #141413; --cds-text-secondary: #5e5d59; --cds-chart-axis: #8f8d86;
+  --cds-chart-grid: #e5e3da; --cds-chart-reference-tint: #f0eee6; --cds-chart-categorical-1: #c96442;
+}
+body, .markdown-body { font-family: "Pretendard GOV Variable", "Noto Sans KR", sans-serif; color: var(--cds-text-primary); }
+.container-lg { max-width: 1040px; }
+.markdown-body { font-size: 16px; line-height: 1.75; }
+.han { font-family: "Noto Sans KR", "Noto Sans SC", "Noto Sans TC", sans-serif; font-size: calc(1em - 1pt); }
+.markdown-body img, .markdown-body svg.widget { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+.markdown-body svg.widget { width: 760px; }
+.markdown-body p > em:only-child { display: block; text-align: center; color: var(--cds-text-secondary); font-size: 14px; }
+.markdown-body table { font-size: 14px; }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", async function () {
+  // 1) 위젯 SVG(<img src=".../figures/widgets/*.svg">)를 페이지 안으로 옮겨 글꼴·색 토큰이 페이지 것을 따르게 한다.
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('img[src*="figures/widgets/"]'));
+  await Promise.all(imgs.map(async function (img) {
+    try {
+      var txt = await (await fetch(img.src)).text();
+      var svg = new DOMParser().parseFromString(txt, "image/svg+xml").documentElement;
+      svg.classList.add("widget");
+      img.replaceWith(document.importNode(svg, true));
+    } catch (e) { /* 실패하면 <img> 그대로 둔다 */ }
+  }));
+  // 2) 한자(\p{Han})를 감싼다: HTML은 <span class="han">, SVG 글자 안은 <tspan class="han">.
+  var rx = /\p{Script=Han}+/gu, SVG = "http://www.w3.org/2000/svg";
+  var skip = { CODE: 1, PRE: 1, SCRIPT: 1, STYLE: 1, KBD: 1, TEXTAREA: 1, TITLE: 1 };
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function (n) {
+      for (var p = n.parentNode; p; p = p.parentNode) {
+        if (skip[p.nodeName] || (p.classList && p.classList.contains("han"))) return NodeFilter.FILTER_REJECT;
+      }
+      rx.lastIndex = 0; return rx.test(n.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+    }
+  });
+  var nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(function (n) {
+    var inSvg = n.parentNode.namespaceURI === SVG;
+    var s = n.nodeValue, frag = document.createDocumentFragment(), last = 0, m;
+    rx.lastIndex = 0;
+    while ((m = rx.exec(s))) {
+      if (m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index)));
+      var el = inSvg ? document.createElementNS(SVG, "tspan") : document.createElement("span");
+      el.setAttribute("class", "han"); el.textContent = m[0]; frag.appendChild(el);
+      last = m.index + m[0].length;
+    }
+    if (last < s.length) frag.appendChild(document.createTextNode(s.slice(last)));
+    n.parentNode.replaceChild(frag, n);
+  });
+});
+</script>

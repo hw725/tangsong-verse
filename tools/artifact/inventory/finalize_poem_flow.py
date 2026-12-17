@@ -2,7 +2,7 @@
 import json, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 import sys
-ROOT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parents[2] / "prosody_run_final6_s1"
+ROOT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__import__("os").environ.get("RUN1", HERE.parents[3] / "runs" / "rn_s1"))
 F = json.load(open(HERE / "_flow_partial.json", encoding="utf-8"))
 R = json.load(open(HERE / "poem_counts_raw.json", encoding="utf-8"))
 O = json.load(open(HERE / "poem_counts_outside_dup.json", encoding="utf-8"))

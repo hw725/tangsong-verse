@@ -1,9 +1,9 @@
 """명단 밖 작자에게도 같은 본문(정자 키)이 실린 4·8구 작품이 근체 표본·40수 시인 표본에 몇 수 들어가는지(읽기 전용)."""
 import sys, json, glob, re, collections, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-S1 = HERE.parents[2] / "prosody_run_final6_s1"
+S1 = pathlib.Path(__import__("os").environ.get("RUN1", HERE.parents[3] / "runs" / "rn_s1"))  # 2026-12-17: 저장소 runs/ 의 실행(RUN1)
 sys.path.insert(0, str(S1 / "code"))
-from poem_core import load_poems, measure, jinti, canon, NOTE, SPLIT, CP, FORMS, SAME_PERSON
+from lib_core import load_poems, measure, jinti, canon, NOTE, SPLIT, CP, FORMS, SAME_PERSON
 files = sorted(glob.glob(str(CP / "poet.*.json")))
 ck = {}
 def key(lines):

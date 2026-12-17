@@ -2,7 +2,7 @@
 판단 문장(결함·결정 표)은 아래 상수에 적고, 숫자는 모두 셈 파일에서 읽는다."""
 import json, re, collections, pathlib, csv
 HERE = pathlib.Path(__file__).resolve().parent
-S1 = HERE.parents[2] / "prosody_run_final6_s1"
+S1 = pathlib.Path(__import__("os").environ.get("RUN1", HERE.parents[3] / "runs" / "rn_s1"))  # 2026-12-17: 저장소 runs/ 의 실행(RUN1)
 R = json.load(open(HERE / "poem_counts_raw.json", encoding="utf-8"))
 X = json.load(open(HERE / "poem_counts_extra.json", encoding="utf-8"))
 B = json.load(open(S1 / "poem" / "results_B.json", encoding="utf-8"))

@@ -3,10 +3,10 @@
 """
 import sys, json, collections, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-S1 = HERE.parents[2] / "prosody_run_final6_s1"
+S1 = pathlib.Path(__import__("os").environ.get("RUN1", HERE.parents[3] / "runs" / "rn_s1"))  # 2026-12-17: 저장소 runs/ 의 실행(RUN1)
 sys.path.insert(0, str(S1 / "code"))
-import poem_core as pc
-from poem_core import load_poems, BASE_CFG, canon, GY, PS, pz, line_tones, measure, jinti_meter
+import lib_core as pc
+from lib_core import load_poems, BASE_CFG, canon, GY, PS, pz, line_tones, measure, jinti_meter
 J = BASE_CFG["judged"]; D = BASE_CFG["dsz_gold"]; CONV = BASE_CFG["conv"]
 SILING = ["徐照", "徐璣", "翁卷", "趙師秀"]
 EXTRA = {**{a: ("四靈(추가)", "송") for a in SILING}, "賈島": ("추가 기준 시인", "당"), "周弼": ("江湖派(추가)", "송"), "許棐": ("江湖派(추가)", "송")}

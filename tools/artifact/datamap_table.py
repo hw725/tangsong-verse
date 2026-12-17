@@ -1,7 +1,7 @@
 """자료 지도 탭의 정제 단계 표(markdown)와 자료 흐름 다이어그램(node 0fe62e07-d0d8) 문구 고침 목록을 결과에서 만든다(2026-12-17).
-사용: python build_datamap_final5.py <inventory 폴더> <결과 루트(s1)> <흐름 위젯 코드.txt> <missing json> <출력 폴더>
+사용: python tools/artifact/datamap_table.py <inventory 폴더> <결과 루트(s1)> <흐름 위젯 코드.txt> <missing json> <출력 폴더>
 수치는 모두 아래 파일에서 읽는다: poem_counts_raw.json, poem_counts_extra.json, poem_flow_data.json(inventory),
-results_B.json·gushi_check.json·yangdu_judged_meta.json(결과 루트), count_missing.py 출력, final_chain6.log(결정성)."""
+results_B.json·gushi_check.json·yangdu_judged_meta.json(결과 루트), count_missing.py 출력, run_chain.log(결정성)."""
 import json, re, sys, pathlib
 INV, ROOT, WCODE, MISS, OUT = map(pathlib.Path, sys.argv[1:6])
 R = json.load(open(INV / "poem_counts_raw.json", encoding="utf-8"))
@@ -11,7 +11,7 @@ G = json.load(open(ROOT / "verify" / "gushi_check.json", encoding="utf-8"))
 META = json.load(open(ROOT / "verify" / "yangdu_judged_meta.json", encoding="utf-8"))
 M = json.load(open(MISS, encoding="utf-8"))
 DET = None
-for line in open(ROOT / "verify" / "final_chain6.log", encoding="utf-8"):
+for line in open(ROOT / "verify" / "run_chain.log", encoding="utf-8"):
     m = re.search(r"결정성 통과: (\d+) 파일 같음", line)
     if m: DET = int(m.group(1))
 assert DET, "결정성 기록 없음"
@@ -112,7 +112,7 @@ rows.append(["10", "시인 문턱 40수", " · ".join(f"{AB[c]} {n(thr[c][0])}" 
 rows.append(["11", "결정성", "해시 시드가 다른 두 벌", "—", f"코드·로그·캐시를 뺀 출력 {DET:,}파일이 바이트까지 같음", "두 벌 대조", "14"])
 head = ["순서", "단계", "들어감", "걸러지거나 고친 양", "남음", "오차를 잡은 장치", "갈림길"]
 md = "| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n" + "\n".join("| " + " | ".join(x) + " |" for x in rows) + "\n"
-(OUT / "datamap_table_final6.md").write_text(md, encoding="utf-8")
+(OUT / "table.md").write_text(md, encoding="utf-8")
 
 # ---- 흐름 다이어그램 문구 ----
 code = open(WCODE, encoding="utf-8").read()

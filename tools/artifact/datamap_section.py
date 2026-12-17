@@ -1,8 +1,8 @@
 """자료 지도 탭 갱신용 조각(JSON)을 만든다(2026-12-17).
-입력: datamap_bundles_final6.md(묶음별 표·목록), datamap_table_final6.md(정제 단계 표).
-출력: datamap_section_final6.json {bundles, refine, defects}. 용어는 게시본 규약(양독→兩讀)으로 바꾼다."""
+입력: docs/datamap/bundles.md(묶음별 표·목록), docs/datamap/table.md(정제 단계 표).
+출력: docs/datamap/section.json {bundles, refine, defects}. 용어는 게시본 규약(양독→兩讀)으로 바꾼다."""
 import json, pathlib
-D = pathlib.Path(__file__).parent
+D = pathlib.Path(__file__).resolve().parents[2] / "docs" / "datamap"  # 2026-12-17: 자료 지도 정본 폴더
 import sys as _sys0, json as _json0, pathlib as _pl0
 _json=_json0; _INV=_pl0.Path(_sys0.argv[1])
 import re as _re
@@ -14,7 +14,7 @@ for _s in _F["steps"]:
 assert len(THR) == 4, THR
 def term(s):
     return s.replace("평측 양독자", "平仄兩讀字").replace("양독자", "兩讀字").replace("양독", "兩讀")
-b = (D / "datamap_bundles_final6.md").read_text(encoding="utf-8").rstrip("\n")
+b = (D / "bundles.md").read_text(encoding="utf-8").rstrip("\n")
 tbl, items = b.split("\n\n")
 items = items.split("\n")
 bundles = tbl + "\n\n" + "\n".join([
@@ -23,7 +23,7 @@ bundles = tbl + "\n\n" + "\n".join([
     items[1] + " [산출: poem/results_B.json]. 시기별 분해는 결과 파일에 시인 목록이 없어 세지 못했다.",
     "- 추가 시인: 賈島(全唐詩), 永嘉四靈 4명·江湖派 周弼·許棐(全宋詩).",
 ])
-refine = (D / "datamap_table_final6.md").read_text(encoding="utf-8").rstrip("\n")
+refine = (D / "table.md").read_text(encoding="utf-8").rstrip("\n")
 import sys as _sys, json as _json, pathlib as _pl
 _INV, _ROOT, _MISS = map(_pl.Path, _sys.argv[1:4])
 R = _json.load(open(_INV / "poem_counts_raw.json", encoding="utf-8"))
@@ -53,5 +53,5 @@ defects = "\n".join([
 out = {"bundles": term(bundles), "refine": term(refine), "defects": term(defects)}
 for k, v in out.items():
     assert "양독" not in v and '"' not in v and "'" not in v and "«" not in v, k
-(D / "datamap_section_final6.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+(D / "section.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print({k: len(v) for k, v in out.items()})
