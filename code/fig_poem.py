@@ -1,7 +1,7 @@
 """운문 문서(56xk)에 싣는 결론 그림 4장. 분석 결과 파일에서 바로 그린다.
 
 입력: poem/results_A.json (calc_main.py), poem/results_B.json (calc_kanripo.py)
-poem1_what_separates.png  자질 묶음별 시기·왕조 일치율(무엇이 당·송을 가르는가)
+poem1_what_separates.png  자질 묶음별 시기·왕조 일치율(당·송 판별 자질)
 poem2_rhyme_trend.png     수구 인운 차용·출운의 시기별 변화
 poem3_author_curve.png    묶음 크기별 작가 판별
 poem4_robustness.png      설정을 바꿨을 때의 시기·왕조 일치율
@@ -56,7 +56,7 @@ def title(fig, key):
     fig.text(0.01, 0.925, sub, fontsize=9.5, color=GREY, va="top")
 
 
-# ---------- 1. 무엇이 당·송을 가르는가 ----------
+# ---------- 1. 당·송 판별 자질 ----------
 BUND = ["전체", "평측만", "압운 규범 3종만", "30운 분포만"]
 
 
@@ -104,8 +104,8 @@ h = [Line2D([], [], marker="o", linestyle="", markerfacecolor=GREY, markeredgeco
      Line2D([], [], marker="o", linestyle="", markerfacecolor="white", markeredgecolor=GREY, label="p ≥ 0.05(우연과 구별 안 됨)"),
      Line2D([], [], color=GREY, linestyle=(0, (2, 2)), label="라벨을 섞은 기준선(우연)")]
 fig.legend(handles=h, loc="lower center", ncol=3, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, 0.035))
-fig.text(0.01, 0.985, "당·송을 구별하는 자질: 평측 하나로는 " + ("어느 시체에서도 왕조가 갈리지 않고," if not PZ_SEP else "세 시체 모두에서 왕조가 갈리고," if len(PZ_SEP) == len(FORM) else "·".join(PZ_SEP) + "에서만 왕조가 갈리고,"), fontsize=11.5, va="top")
-fig.text(0.01, 0.95, ("압운 묶음은 세 시체 모두에서 왕조를 가른다" if len(RH_SEP) == len(FORM) else "압운 묶음은 " + "·".join(RH_SEP) + "에서만 왕조를 가른다" if RH_SEP else "압운 묶음도 왕조를 가르지 못한다"), fontsize=11.5, va="top")
+fig.text(0.01, 0.985, TITLES["poem1"][0], fontsize=11.5, va="top")
+fig.text(0.01, 0.95, TITLES["poem1"][1], fontsize=9.5, color=GREY, va="top")
 fig.tight_layout(rect=(0, 0.07, 1, 0.91))
 fig.text(0.01, 0.008, SRC, fontsize=7, color=GREY)
 fig.savefig(O / "poem1_what_separates.png", dpi=DOC_DPI); plt.close(fig); print("저장", O / "poem1_what_separates.png")
@@ -202,8 +202,8 @@ h = [Line2D([], [], color="#555555", linewidth=0.9, label="기준 설정 값"),
      Line2D([], [], marker="o", linestyle="", markerfacecolor=GREY, markeredgecolor=GREY, label="p < 0.05"),
      Line2D([], [], marker="o", linestyle="", markerfacecolor="white", markeredgecolor=GREY, label="p ≥ 0.05")]
 fig.legend(handles=h, loc="lower center", ncol=4, frameon=False, fontsize=8.5, bbox_to_anchor=(0.5, 0.025))
-fig.text(0.01, 0.988, "같은 표본에서는 설정을 바꿔도 시기·왕조 일치율이 모두 우연 기준선 위에 남는다", fontsize=11, va="top")
-fig.text(0.01, 0.962, "빈 점(우연과 구별 안 됨)은 『광운』 하나로 바꾼 설정과 총집 체명 표본" + ("" if not OTHER else ", 그리고 " + "·".join(f"{f} {k}" for f, k in OTHER)) + "에 몰린다", fontsize=9.5, color=GREY, va="top")
+fig.text(0.01, 0.988, TITLES["poem4"][0], fontsize=11, va="top")
+fig.text(0.01, 0.962, TITLES["poem4"][1], fontsize=9.5, color=GREY, va="top")
 fig.tight_layout(rect=(0, 0.05, 1, 0.945))
 fig.text(0.01, 0.006, SRC, fontsize=7, color=GREY)
 fig.savefig(O / "poem4_robustness.png", dpi=DOC_DPI); plt.close(fig); print("저장", O / "poem4_robustness.png")

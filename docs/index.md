@@ -10,53 +10,53 @@ title: 한시 운율 계량 시범 분석 — 당·송 근체시의 평측과 �
 
 ## 산점도
 
-![그림 1a](figures/poem5_scatter_a.png)
+![그림 1a](figures/poem5_scatter_a.png?v=69398bff)
 
-![그림 1b](figures/poem5_scatter_b.png)
+![그림 1b](figures/poem5_scatter_b.png?v=4d1f221c)
 
-![그림 1c](figures/poem5_scatter_c.png)
+![그림 1c](figures/poem5_scatter_c.png?v=9d84f2fe)
 
 그림 1. 시체별 주성분 평면의 시인 분포(1a 칠언율시, 1b 오언율시, 1c 칠언절구). 표본은 근체 체명 작품과, 체명이 없으면 근체 규칙(평성운·2·4 이성·대·점, 변격 두 구형 면제, 三平, 칠언율시는 완화 규칙)을 지킨 작품이고, 시체별로 40수 이상인 시인만 넣었다. 축은 시체마다 따로 계산해 장끼리 뜻이 같지 않으며, 축 이름에는 가장 크게 실린 자질 두 개와 그 적재값을 적었다. 점 하나가 시인 한 명이고, ×는 시기별 평균 위치, 타원은 작품을 복원추출해 평균을 다시 낸 300회의 95% 범위, 화살표는 수록 순서 전반에서 후반으로 뚜렷이 옮겨 간 시인이다(무작위 반분 거리 평균의 1.5배 이상, Holm 보정 p < 0.05. 부록 「수록 순서 전반과 후반의 차이」와 같은 기준). 칠언율시: 劉克莊. 오언율시: 없음. 칠언절구: 劉克莊·朱熹·楊萬里.
 
 ## 그래프
 
-![그림 2](figures/poem1_what_separates.png)
+![그림 2](figures/poem1_what_separates.png?v=c20e930c)
 
 그림 2. 자질 묶음 하나씩만 쓴 블라인드 평가. 행은 시체, 열은 왕조 일치율과 시기 일치율이다. 채운 점은 p < 0.05, 빈 점은 우연과 구별되지 않는 값(p ≥ 0.05), 세로 점선은 그 시체의 라벨을 섞은 기준선(우연)이다. 가로축 범위는 모든 패널이 같다.
 
-![그림 3](figures/poem2_rhyme_trend.png)
+![그림 3](figures/poem2_rhyme_trend.png?v=60a2e123)
 
 그림 3. 수구 인운 차용과 출운의 시기별 비율(근체 표본).
 
-![그림 4](figures/poem3_author_curve.png)
+![그림 4](figures/poem3_author_curve.png?v=a1c70ae3)
 
 그림 4. 한 묶음의 작품 수에 따른 작가 판별. 점선은 우연 수준이다.
 
-![그림 5](figures/poem4_robustness.png)
+![그림 5](figures/poem4_robustness.png?v=5221353c)
 
 그림 5. 설정별 왕조·시기 일치율. 행은 시체, 열은 왕조 일치율과 시기 일치율이다. 세로 실선은 기준 설정 값, 세로 점선은 라벨을 섞은 기준선(우연)이고, 채운 점은 p < 0.05, 빈 점은 p ≥ 0.05이다. 점이 실선에서 벗어난 만큼이 설정에 따른 흔들림이다. 총집 체명 표본은 시인 표본이 달라 우연 기준선도 다르므로 점선과 바로 비교하지 않는다. 칠언절구 총집 체명 표본에는 송 시인이 없어 왕조 일치율이 없다.
 
-![그림 6](figures/poem6_pailu_ident.png)
+![그림 6](figures/poem6_pailu_ident.png?v=deccc798)
 
 그림 6. 오언 10구 이상에서 식별 기준별 근체 체명 포착률과 표본 속 고시 몫(추정).
 
-![그림 7](figures/poem7_pailu_chuyun.png)
+![그림 7](figures/poem7_pailu_chuyun.png?v=9ef65e91)
 
 그림 7. 운자 단위 출운의 시기별 비율. 율시는 주 표본(체명 근체 포함), 배율은 엄격 율격 표본이다.
 
 ## 다이어그램
 
-![분석 결정 분기와 재측정](figures/widgets/decision_graph.svg)
+![분석 결정 분기와 재측정](figures/widgets/decision_graph.svg?v=5122df50)
 
-*분석 결정의 갈림길 · 본선과 다시 잰 곁가지*
+*분석 결정 분기 · 본선과 재측정 대안*
 
-![시체·자질 묶음별 왕조 판별](figures/widgets/example_diagram.svg)
+![시체·자질 묶음별 왕조 판별](figures/widgets/example_diagram.svg?v=cde68352)
 
-*본보기: 그림 2를 다이어그램으로 · 시체 3 × 자질 묶음 4*
+*그림 2 도식 · 시체 3 × 자질 묶음 4*
 
-![근체 표본 구축 과정](figures/widgets/data_flow.svg)
+![근체 표본 구축 과정](figures/widgets/data_flow.svg?v=e5fd3ca8)
 
-*자료 흐름 · 원천에서 시체별 근체 표본까지 다섯 단계*
+*자료 흐름 · 원천에서 시체별 근체 표본까지 5단계*
 
 ## 자료 출처
 
