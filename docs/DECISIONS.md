@@ -39,3 +39,4 @@
 - 웹 문서(GitHub Pages)는 아티팩트를 따른다: `docs/article.md`는 본문 탭 내보내기, `docs/index.md`는 요약 탭과 같은 구성. 위젯은 게시본 코드를 React로 그린 정적 SVG(`docs/figures/widgets/`)이고, 페이지에서는 SVG를 문서 안으로 옮겨 글꼴과 색 토큰을 페이지 것으로 쓴다. 색 토큰 값은 Claude 문서 밝은 테마에 맞춘 근삿값이다(화면에서 잰 값이 아님).
 - 글꼴: 기본 Pretendard GOV Variable(전체 글리프 woff2). 한자(\p{Han}, 간체 포함)는 Google Fonts의 Noto Sans KR→SC→TC 순으로 1pt 작게. KR만으로는 문서 한자 598종 가운데 87자(주로 간체)가 빠져 SC·TC를 덧붙였고, 셋을 합치면 빠진 글자 0이다. 처음 준비한 Spoqa Han Sans Neo·Sarasa는 쓰지 않아 휴지통.
 - 옛 리뷰용 요약 사본(`docs/review_summary.md`)은 아티팩트 요약 탭이 바뀌어 휴지통.
+- 제목 정리(사용자 지시): 그림·위젯 제목은 PPT 문구처럼 짧은 한자어 명사형으로 쓴다. 그림 2·5 제목과 부제(`inputs/fig_titles.json`, `code/fig_poem.py`), 위젯 제목 3개와 위젯 설명 3개, 도입 문단 둘째 문장 삭제를 아티팩트·원고·웹 문서에 같게 반영했다. 웹 문서의 그림 주소에는 내용 해시(`?v=`)를 붙여 Pages의 10분 캐시 때문에 바뀐 그림이 안 보이는 일을 막는다.
