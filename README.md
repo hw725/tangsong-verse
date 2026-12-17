@@ -5,6 +5,7 @@
 - 원고: [docs/body_v7_final.md](docs/body_v7_final.md)
 - 결정 기록: [docs/DECISIONS.md](docs/DECISIONS.md)
 - 자료 출처: [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)
+- 라이선스: 코드 MIT([LICENSE](LICENSE)), 자료·원고 CC BY-SA 4.0([LICENSE-DATA.md](LICENSE-DATA.md))
 
 ![시체를 가르는 것](docs/figures/poem1_what_separates.png)
 
