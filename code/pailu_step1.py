@@ -1,14 +1,14 @@
 """배율 1단계: 10구 이상 짝수 구 작품 모으기, 작품 수 표, 체명 정답 대조로 근체 식별 정확도.
-판정 함수는 poem_core.py, 체명 대조 함수는 poem_kanripo.py 앞부분(load_kr·match 등)을 그대로 실행해 쓴다.
+판정 함수는 lib_core.py, 체명 대조 함수는 calc_kanripo.py 앞부분(load_kr·match 등)을 그대로 실행해 쓴다.
 출력 ../pailu/
 """
 import csv, json, collections, pathlib
 import numpy as np
-from poem_core import *
+from lib_core import *
 
 HERE = pathlib.Path(__file__).resolve().parent
 # poem_kanripo.py에서 함수 정의 부분만(작품 읽기 이전까지) 그대로 실행한다
-_src = open(HERE / "poem_kanripo.py", encoding="utf-8").read()
+_src = open(HERE / "calc_kanripo.py", encoding="utf-8").read()
 exec(_src.split("POEMS = load_poems(all_even=True)")[0])
 
 PO = W / "pailu"; PO.mkdir(exist_ok=True)

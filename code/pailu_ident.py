@@ -8,7 +8,7 @@
 """
 import pickle, csv, json, collections
 import numpy as np
-from poem_core import *
+from lib_core import *
 
 D = pickle.load(open(W / "pailu" / "step1.pkl", "rb"))
 POEMS, M, MG, MATCH = D["POEMS"], D["M"], D["MG"], D["MATCH"]

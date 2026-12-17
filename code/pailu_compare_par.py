@@ -1,8 +1,8 @@
 """pailu_compare 축소 시뮬레이션의 반복 한 묶음(2026-12-17 속도).
 반복마다 난수 상태를 부모가 미리 적어 넘기므로, 어느 프로세스에서 돌든 원래 차례 실행과 같은 난수·같은 값이 나온다."""
 import numpy as np
-import poem_core
-from poem_core import Space, dist, nn_agree, bundle_id
+import lib_core as poem_core
+from lib_core import Space, dist, nn_agree, bundle_id
 
 
 def dry_states(rng, S, pp, nn, iters=200, reps=50):

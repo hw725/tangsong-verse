@@ -5,8 +5,8 @@
 """
 import pickle, csv, json, collections
 import numpy as np
-import poem_core
-from poem_core import *
+import lib_core as poem_core
+from lib_core import *
 
 rng = np.random.default_rng(20261214)
 PO = W / "pailu"

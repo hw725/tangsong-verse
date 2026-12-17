@@ -3,8 +3,8 @@
 본운·판정 규칙은 poem_core.measure와 같다(그 작품 운자들에서 가장 많이 나온 운).
 """
 import pickle, csv, collections
-from poem_core import *
-import pailu_eval_lib as L
+from lib_core import *
+import pailu_lib as L
 
 PO = W / "pailu"
 rows = []

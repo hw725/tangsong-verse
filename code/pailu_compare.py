@@ -7,8 +7,8 @@
 """
 import json, csv, collections, pickle
 import numpy as np
-import poem_core
-from poem_core import *
+import lib_core as poem_core
+from lib_core import *
 import pailu_compare_par as PAR
 
 PO = W / "pailu"

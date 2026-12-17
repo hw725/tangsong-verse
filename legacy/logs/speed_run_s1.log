@@ -1,2 +1,0 @@
-run_parallel.sh: line 61: syntax error near unexpected token `do'
-run_parallel.sh: line 61: `�율시 오언율시 칠언절구; do runf "$f" & pids+=($!); done'

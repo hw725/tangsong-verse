@@ -8,8 +8,8 @@
 6) 미정 비율: 판정 없음 > 관례만 > 관례+판정(+음주) 순으로 줄어든다."""
 import json, sys
 import numpy as np
-from poem_core import *
-from poem_core import _det  # 밑줄 이름은 * 로 들어오지 않는다
+from lib_core import *
+from lib_core import _det  # 밑줄 이름은 * 로 들어오지 않는다
 
 ok = True
 
@@ -21,7 +21,7 @@ def check(name, cond, info=""):
 
 check("1 설정 키", set(BASE_CFG) <= {"book", "resolve", "conv", "judged", "dsz_gold"} and "dsz" not in BASE_CFG, sorted(BASE_CFG))
 import pathlib as _pl
-_ns = {}; exec((_pl.Path(__file__).resolve().parent / "zongtang.py").read_text(encoding="utf-8").split("MIN_BASE")[0], _ns)
+_ns = {}; exec((_pl.Path(__file__).resolve().parent / "calc_zongtang.py").read_text(encoding="utf-8").split("MIN_BASE")[0], _ns)
 P = load_poems(all_even=True) + load_poems(all_even=True, extra=_ns["EXTRA"])  # 宗唐 추가 시인(X 항목)도 색인(2026-12-13 재검토 D2)
 idx = {(po["author"], po.get("order")): po for po in P}
 # 12-16(사용자 승인): 결함 4·9로 뺀 작품의 판정 키는 짝이 없는 것이 정상이다. 못 찾은 키는 제외 규칙을 끄고 다시 읽어
