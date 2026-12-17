@@ -1,0 +1,100 @@
+{"id": "P065132", "sense": "듣다(청담을 들으며 경을 넘기다)", "pred": "undecided", "reading": "", "why": "平 他丁·去 他定 釋義에 모두 聆也가 있어 듣다의 뜻으로는 두 독음을 가를 수 없음"}
+{"id": "P065134", "sense": "보다(鑑湖를 구경하다)", "pred": "undecided", "reading": "", "why": "平 苦寒 視也, 去 苦旰은 又音 참조뿐. 보다의 뜻으로 평측 두 독음이 함께 쓰여 뜻으로 가를 수 없음"}
+{"id": "P065135", "sense": "보다(朝漢臺를 누가 보랴)", "pred": "undecided", "reading": "", "why": "보다의 뜻은 平·去 같은 뜻의 두 독음으로 가를 수 없음"}
+{"id": "P065142", "sense": "보라(君看, 청유)", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065165", "sense": "함께 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065173", "sense": "솔바람 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065200", "sense": "눈 속에서 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065220", "sense": "되풀이해 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065260", "sense": "가는 허리만 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065270", "sense": "석양을 바라보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065289", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065294", "sense": "(시를) 보다·살피다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065311", "sense": "때때로 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065333", "sense": "(벽곡방을) 보다·읽다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065342", "sense": "듣는 사람", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065348", "sense": "또 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065357", "sense": "노래를 들어 보다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065370", "sense": "창구멍으로 내다보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065375", "sense": "강의를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065403", "sense": "봄을 더 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065430", "sense": "고요히 구름을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065458", "sense": "한 해 봄을 또 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065474", "sense": "보기를 기다리다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065484", "sense": "학춤 구경에 빠지다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065485", "sense": "꽃구경", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065495", "sense": "보라(君看)", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065540", "sense": "개구리 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065554", "sense": "모란을 다 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065555", "sense": "종소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065567", "sense": "서로 마주 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065581", "sense": "새소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065586", "sense": "생황 노래를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065598", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065615", "sense": "(겨루어) 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065649", "sense": "(차마) 들을 수 없다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065656", "sense": "누워서 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065657", "sense": "남의 얼굴을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065659", "sense": "(글을) 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065670", "sense": "와서 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065696", "sense": "고갯마루 매화까지 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065710", "sense": "해가 도는 것을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065711", "sense": "멀리 꽃을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065731", "sense": "빗소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065744", "sense": "원숭이 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065754", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065759", "sense": "매미 소리를 다 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065781", "sense": "밥 짓는 것을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065805", "sense": "서로 마주 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065818", "sense": "도리어 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065832", "sense": "이미 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065835", "sense": "온 성이 나와 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065864", "sense": "꽃구경", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065866", "sense": "수리를 지켜보다", "pred": "undecided", "reading": "", "why": "보다(돌보다)의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065868", "sense": "창 두드리는 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065869", "sense": "고향 말소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065889", "sense": "기러기 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065891", "sense": "문을 나서서 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065908", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P065917", "sense": "뱃노래를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065927", "sense": "어부 노래를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P065992", "sense": "사슴이 노는 것을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066003", "sense": "산을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066006", "sense": "(내가 미친 듯이 하도록) 내버려 두다", "pred": "仄", "reading": "他定", "why": "듣다가 아니라 聽任·聽從(맡기다·허락하다)의 뜻이라 去聲 쪽 待也·謀也 계열. 일반 破讀으로 聽從은 去聲"}
+{"id": "P066007", "sense": "강의를 다시 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066013", "sense": "다투어 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066024", "sense": "물소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066041", "sense": "사람들이 보기에", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066104", "sense": "새 노래를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066114", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066123", "sense": "저녁 매미 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066124", "sense": "(장차) 보게 되리라", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066146", "sense": "산을 바라보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066157", "sense": "누워서 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066170", "sense": "꽃구경", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066197", "sense": "내려다보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066221", "sense": "(남의 비웃음을) 따르다·개의하다", "pred": "仄", "reading": "他定", "why": "귀로 듣는 것이 아니라 聽從(받아들이다)의 뜻이라 去聲 쪽 謀也·待也 계열. 일반 破讀으로 聽從은 去聲"}
+{"id": "P066226", "sense": "약초 심는 것을 지켜보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066252", "sense": "(돌아가기를) 기다리다·맡겨 두다", "pred": "仄", "reading": "他定", "why": "귀로 듣는 뜻이 아니고 去聲 釋義 待也(기다리다)·聽任에 해당. 문맥이 다소 모호함"}
+{"id": "P066254", "sense": "꽃구경", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066273", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066291", "sense": "한가로이 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066297", "sense": "일어나 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066335", "sense": "~로 여겨 보다(看作)", "pred": "undecided", "reading": "", "why": "보다·여기다의 뜻으로 『廣韻』 두 독음을 가르는 釋義가 없음"}
+{"id": "P066353", "sense": "연못가를 돌며 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066359", "sense": "종소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066372", "sense": "나무 찍는 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066406", "sense": "보기 좋다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066426", "sense": "보고 나니", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066442", "sense": "발 너머로 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066452", "sense": "귀로 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066464", "sense": "한 번 우는 때를 귀 기울여 기다리다", "pred": "undecided", "reading": "", "why": "듣다(聆也)로도 기다리다(待也)로도 읽혀 뜻이 정해지지 않음"}
+{"id": "P066485", "sense": "수레 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066486", "sense": "거문고 소리를 듣다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}
+{"id": "P066525", "sense": "다투어 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066554", "sense": "내려가 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066697", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066702", "sense": "새 실을 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066703", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066741", "sense": "천 번이나 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음이 같은 뜻이라 가를 수 없음"}
+{"id": "P066749", "sense": "(꾀꼬리 소리를) 들어도 모자라다", "pred": "undecided", "reading": "", "why": "두 독음 釋義에 모두 聆也가 있어 가를 수 없음"}

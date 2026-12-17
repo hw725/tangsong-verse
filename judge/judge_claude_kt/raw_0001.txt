@@ -1,0 +1,100 @@
+{"id": "P051208", "sense": "바라보다(漠漠히 보아도 끝이 없음)", "pred": "undecided", "reading": "", "why": "苦寒 「視也」와 苦旰(又苦干切)은 뜻이 같은 상호 참조라 뜻으로 독음을 가를 수 없음"}
+{"id": "P051213", "sense": "매화를 보다", "pred": "undecided", "reading": "", "why": "「보다」의 뜻은 平聲·去聲 두 독음에 같이 걸리고, 去聲 釋義는 상호 참조뿐임"}
+{"id": "P051214", "sense": "물을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 平聲·去聲에서 구별되지 않음"}
+{"id": "P051219", "sense": "귀 기울여 듣다(귀뚜라미 소리)", "pred": "undecided", "reading": "", "why": "「聆也」는 他丁·他定 두 독음에 모두 실려 있어, 듣다의 뜻으로는 가를 수 없음"}
+{"id": "P051241", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051249", "sense": "닭 우는 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051255", "sense": "삿갓 쓰고 바라보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051278", "sense": "(아이가 시를 읊는 것을) 보다", "pred": "undecided", "reading": "", "why": "보다의 뜻은 두 독음에서 구별되지 않음"}
+{"id": "P051289", "sense": "이정표(堠)를 바라보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051307", "sense": "돌을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051327", "sense": "직접 보다(물 트는 것을 지켜봄)", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051336", "sense": "누워서 바라보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051342", "sense": "다 보다(看盡)", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051445", "sense": "거울을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051465", "sense": "옥 같은 봉우리를 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051497", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051516", "sense": "다 보다(看盡)", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051541", "sense": "매미 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051553", "sense": "다투어 구경하다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051581", "sense": "(이 소리를) 듣다", "pred": "undecided", "reading": "", "why": "들음(聆)의 뜻으로, 두 독음에서 구별되지 않음"}
+{"id": "P051606", "sense": "산을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051608", "sense": "편지를 뜯어 읽다·보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051617", "sense": "(효사의 뜻을) 보라", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051625", "sense": "바람 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051636", "sense": "임금이 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051652", "sense": "보다(흰머리 나는 것을 보지 말라)", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051673", "sense": "듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051688", "sense": "바야흐로 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051697", "sense": "누워서 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051699", "sense": "(피리 소리를) 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051716", "sense": "피리 소리를 듣는 듯하다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051787", "sense": "보건대(그대에게 도기가 많음)", "pred": "undecided", "reading": "", "why": "보다·살피다의 뜻은 두 독음에서 같음"}
+{"id": "P051792", "sense": "눈앞에 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051808", "sense": "멀리 바라보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051810", "sense": "고요히 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051829", "sense": "눈으로 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051877", "sense": "보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051894", "sense": "징 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051905", "sense": "풍악을 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P051941", "sense": "산을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051949", "sense": "다시 와서 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P051987", "sense": "看看(곧·머지않아)의 부사", "pred": "undecided", "reading": "", "why": "韻書에 看看을 별도 독음으로 가르는 釋義가 없고, 두 독음의 뜻도 같음"}
+{"id": "P051998", "sense": "뱃노래를 먼저 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052005", "sense": "(내 청을) 들어주다·따르다", "pred": "仄", "reading": "他定", "why": "술을 많이 따르지 말라는 청을 받아들이라는 聽從의 뜻 — 去聲 「待也·謀也」 쪽이며, 聽從·聽任은 去聲이라는 破讀 관례를 따름"}
+{"id": "P052022", "sense": "노래를 들어라", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052034", "sense": "솔방울 떨어지는 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052045", "sense": "시험 삼아 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052089", "sense": "새벽에 바라보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052109", "sense": "거문고 소리를 들은 것을 후회하다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052124", "sense": "바둑 두는 것을 구경하다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052143", "sense": "차마 보지 못하다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052164", "sense": "고요히 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052170", "sense": "산을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052179", "sense": "물을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052182", "sense": "(그대의 기색을) 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052186", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052190", "sense": "누워서 바라보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052202", "sense": "법문을 들으러 오다", "pred": "undecided", "reading": "", "why": "들음(聆)의 뜻으로, 두 독음에서 공통"}
+{"id": "P052213", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052217", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052223", "sense": "行看(곧·막 ~하려 함)", "pred": "undecided", "reading": "", "why": "부사적 용법이어도 韻書에 독음을 가르는 釋義가 없고, 두 독음의 뜻이 같음"}
+{"id": "P052235", "sense": "신선들을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052246", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052257", "sense": "그대로 두다·맡겨 두다(聽任: 한낮 땀방울이 흐르게 둠)", "pred": "仄", "reading": "他定", "why": "듣다가 아니라 「~하게 내버려 두다」의 聽任 — 去聲 계열(待也·謀也)의 破讀 관례"}
+{"id": "P052299", "sense": "누워서 맷돌 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052310", "sense": "바라봄과 들음(眺聽)", "pred": "undecided", "reading": "", "why": "들음(聆)의 뜻으로, 두 독음에서 공통"}
+{"id": "P052329", "sense": "우러러보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052351", "sense": "보아라(看取)", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052362", "sense": "달을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052397", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052409", "sense": "일찍 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052420", "sense": "밝은 달을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052425", "sense": "나를 위해 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052440", "sense": "구름을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052451", "sense": "보건대·보아하니", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052458", "sense": "앉아서 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052460", "sense": "꾀꼬리 소리를 듣다", "pred": "undecided", "reading": "", "why": "들음(聆)의 뜻으로 읽히며, 두 독음에서 공통"}
+{"id": "P052498", "sense": "그림 속에서 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052500", "sense": "看看(곧·어느덧)의 부사", "pred": "undecided", "reading": "", "why": "韻書에 독음을 가르는 釋義가 없고, 두 독음의 뜻이 같음"}
+{"id": "P052501", "sense": "늘 보아 익숙하다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052542", "sense": "보게 되다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052556", "sense": "자세히 듣다(諦聽)", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052570", "sense": "종소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052607", "sense": "눈앞에 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052650", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052671", "sense": "그윽한 들음(명사적)", "pred": "undecided", "reading": "", "why": "들음(聆)의 뜻으로, 두 독음에서 공통"}
+{"id": "P052733", "sense": "와서 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052739", "sense": "들어 보다(聽看)", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052755", "sense": "책을 자주 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052766", "sense": "칼을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052778", "sense": "(책을) 볼 필요가 없다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052791", "sense": "구름을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052792", "sense": "광대놀이를 구경하다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052798", "sense": "원숭이 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 平聲·去聲 공통"}
+{"id": "P052826", "sense": "들을 만하다", "pred": "undecided", "reading": "", "why": "들음(聆)의 뜻으로, 두 독음에서 공통"}
+{"id": "P052837", "sense": "(이 말을) 들어 따르다·받아들이다", "pred": "仄", "reading": "他定", "why": "권면하는 말을 따르는 聽從의 뜻 — 去聲 「待也·謀也」 계열의 破讀 관례"}
+{"id": "P052841", "sense": "얼굴과 귀밑머리를 비춰 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052846", "sense": "거울을 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052870", "sense": "바둑을 구경하다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}
+{"id": "P052927", "sense": "임금이 보다", "pred": "undecided", "reading": "", "why": "보다(視)의 뜻은 두 독음에서 같음"}

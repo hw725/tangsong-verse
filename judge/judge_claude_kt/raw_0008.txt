@@ -1,0 +1,100 @@
+{"id": "P063059", "char": "看", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "苦旰切은 「又苦干切」뿐이라 두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063066", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "平·去 두 독음의 釋義에 모두 「聆也」가 있어 「듣다」로는 갈리지 않는다"}
+{"id": "P063100", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063125", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063135", "char": "看", "sense": "앉아서 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063166", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063169", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063219", "char": "看", "sense": "보기에", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063221", "char": "看", "sense": "바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063249", "char": "看", "sense": "함께 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063312", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063316", "char": "聽", "sense": "듣다(문맥 불분명)", "pred": "undecided", "reading": "", "why": "「聽從·任」 뜻인지 문맥으로 확정되지 않고, 「듣다」라면 두 독음이 같다"}
+{"id": "P063363", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063366", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063389", "char": "看", "sense": "보아하니", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063390", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063414", "char": "看", "sense": "看看(머지않아, 보는 사이에)", "pred": "undecided", "reading": "", "why": "「보다」 계열의 첩어이고 두 독음은 뜻 구별이 없다"}
+{"id": "P063423", "char": "看", "sense": "구경하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063426", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063427", "char": "看", "sense": "와서 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063458", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063462", "char": "看", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063493", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063495", "char": "看", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063515", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063550", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063573", "char": "看", "sense": "빌려 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063585", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063595", "char": "看", "sense": "책을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063606", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063608", "char": "看", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063613", "char": "看", "sense": "보기에", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063624", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063630", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063655", "char": "看", "sense": "칼을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063659", "char": "看", "sense": "보다(바라보는 사이)", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063671", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063690", "char": "看", "sense": "멀리 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063716", "char": "聽", "sense": "송사를 심리하다(聽訟)", "pred": "undecided", "reading": "", "why": "聽訟의 聽은 「듣고 다스리다」로 聆 계열이다. 去聲 「謀也」로 볼지는 釋義만으로 갈리지 않는다"}
+{"id": "P063736", "char": "看", "sense": "책을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063777", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063788", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063812", "char": "聽", "sense": "(소식을) 듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063814", "char": "看", "sense": "일어나 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063821", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063841", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063853", "char": "看", "sense": "입어 보다(시험 삼아 ~해 보다)", "pred": "undecided", "reading": "", "why": "「보다」 계열이며 두 독음은 뜻 구별이 없다"}
+{"id": "P063856", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063882", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063887", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063895", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063903", "char": "聽", "sense": "누워서 듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063914", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063923", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063925", "char": "看", "sense": "보기에", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063928", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P063946", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P063995", "char": "看", "sense": "지켜보다(감독하다)", "pred": "undecided", "reading": "", "why": "『廣韻』 釋義에 「지키다」 뜻의 구별이 없고 두 독음 모두 「보다」다"}
+{"id": "P063997", "char": "看", "sense": "살펴보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064004", "char": "看", "sense": "(책을) 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064005", "char": "看", "sense": "몰래 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064042", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064051", "char": "看", "sense": "와서 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064055", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P064078", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064134", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064190", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064203", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064269", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064272", "char": "看", "sense": "다투어 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064301", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P064336", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064418", "char": "看", "sense": "산을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064420", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064440", "char": "看", "sense": "~으로 여기다", "pred": "undecided", "reading": "", "why": "「보다」에서 나온 뜻이며 두 독음은 뜻 구별이 없다"}
+{"id": "P064461", "char": "聽", "sense": "내버려 두다, 하는 대로 맡기다(聽任)", "pred": "仄", "reading": "他定", "why": "자지 않게 내버려 둔다는 「任·從」 뜻이다. 去聲은 「待也·謀也」 등 聆 밖의 뜻을 맡는다는 일반 破讀 관례"}
+{"id": "P064476", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P064511", "char": "看", "sense": "~해 보다", "pred": "undecided", "reading": "", "why": "「보다」 계열이며 두 독음은 뜻 구별이 없다"}
+{"id": "P064545", "char": "看", "sense": "찾아보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064576", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P064615", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064619", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064661", "char": "看", "sense": "책을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064690", "char": "看", "sense": "보기에", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064695", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064764", "char": "聽", "sense": "취하는 대로 맡기다(從聽=任從)", "pred": "仄", "reading": "他定", "why": "「從聽醉」는 취하도록 내버려 둔다는 聽任 뜻이다. 聆과 다른 뜻은 去聲이라는 일반 破讀 관례"}
+{"id": "P064812", "char": "看", "sense": "눈으로 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064835", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064882", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064892", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P064894", "char": "看", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064921", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P064948", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P065012", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P065029", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P065038", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P065068", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}
+{"id": "P065089", "char": "看", "sense": "~으로 여기다", "pred": "undecided", "reading": "", "why": "「보다」에서 나온 뜻이며 두 독음은 뜻 구별이 없다"}
+{"id": "P065121", "char": "聽", "sense": "(신발 소리를) 듣다", "pred": "undecided", "reading": "", "why": "두 독음에 모두 「聆也」가 있다"}
+{"id": "P065122", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 「보다」로 뜻 구별이 없다"}

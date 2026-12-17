@@ -1,0 +1,100 @@
+{"id": "P004301", "sense": "몰다(동사)", "pred": "平", "reading": "豈俱", "why": "驅馳也; 去聲은 반절 상호참조뿐"}
+{"id": "P004302", "sense": "흔들려 떨어지다", "pred": "undecided", "reading": "", "why": "平 動也·去 搖動으로 뜻이 같음"}
+{"id": "P004303", "sense": "남은(터)", "pred": "平", "reading": "以追", "why": "失也亡也 계열 '남기다'; 去는 贈"}
+{"id": "P004304", "sense": "타다(동사)", "pred": "平", "reading": "渠羈", "why": "跨馬也, 동사 騎는 平"}
+{"id": "P004305", "sense": "겹침(重陽)", "pred": "平", "reading": "直容", "why": "複也曡也"}
+{"id": "P004306", "sense": "음역 인명 維摩", "pred": "平", "reading": "莫婆", "why": "음역 고유명사, 按摩의 去聲 뜻 아님"}
+{"id": "P004307", "sense": "곁(傍人)", "pred": "平", "reading": "步光", "why": "側也近也"}
+{"id": "P004308", "sense": "화친하다", "pred": "平", "reading": "戶戈", "why": "和順也諧也; 去는 聲相應"}
+{"id": "P004309", "sense": "항렬·줄(綴行)", "pred": "平", "reading": "胡郎", "why": "伍也列也"}
+{"id": "P004310", "sense": "북두 자루(斗杓)", "pred": "平", "reading": "甫遙", "why": "北斗柄星"}
+{"id": "P004311", "sense": "보다", "pred": "undecided", "reading": "", "why": "平·去 모두 視의 뜻으로 같음"}
+{"id": "P004312", "sense": "나누다·가르다(동사)", "pred": "平", "reading": "府文", "why": "說文別也; 去는 分劑(명사)"}
+{"id": "P004313", "sense": "~하려 하다/데려오다", "pred": "平", "reading": "即良", "why": "行也·助辭; 去는 將帥"}
+{"id": "P004314", "sense": "가라앉다(陸沈)", "pred": "平", "reading": "直深", "why": "沒也"}
+{"id": "P004315", "sense": "선명하다", "pred": "平", "reading": "相然", "why": "鮮潔也; 上은 少也"}
+{"id": "P004316", "sense": "다만(부사)", "pred": "仄", "reading": "諸氏", "why": "부사 '다만'의 只는 관례상 上聲으로 읽음"}
+{"id": "P004317", "sense": "~를 위해(爲問)", "pred": "仄", "reading": "于僞", "why": "助也, 대신하여 묻다"}
+{"id": "P004318", "sense": "보다", "pred": "undecided", "reading": "", "why": "平·去 모두 視의 뜻"}
+{"id": "P004319", "sense": "서로·이어(相承)", "pred": "平", "reading": "息良", "why": "부사 相, 去는 輔相"}
+{"id": "P004320", "sense": "설령(접속)", "pred": "仄", "reading": "子用", "why": "放縱 계열 縱은 去; 平은 縱橫"}
+{"id": "P004321", "sense": "오직", "pred": "平", "reading": "以追", "why": "獨也; 上은 응답 唯諾"}
+{"id": "P004322", "sense": "(내게) 부쳐 오다, 방향 부사", "pred": "平", "reading": "息良", "why": "부사 相"}
+{"id": "P004323", "sense": "또(접속)", "pred": "仄", "reading": "七也", "why": "접속사 且는 七也切; 子魚는 문말 어조사"}
+{"id": "P004324", "sense": "바치다", "pred": "仄", "reading": "許建", "why": "進也"}
+{"id": "P004325", "sense": "~를 위해", "pred": "仄", "reading": "于僞", "why": "助也, 爲人 = 남을 위해"}
+{"id": "P004326", "sense": "중히 여기다", "pred": "仄", "reading": "直隴", "why": "厚也慎也, 무겁다 계열"}
+{"id": "P004327", "sense": "소홀하다·게으르다", "pred": "平", "reading": "所葅", "why": "遠也·疎; 去는 記也"}
+{"id": "P004328", "sense": "넘다", "pred": "undecided", "reading": "", "why": "'넘다'의 過는 平·仄 통용"}
+{"id": "P004329", "sense": "넉넉하다", "pred": "平", "reading": "如招", "why": "益也餘也"}
+{"id": "P004330", "sense": "호로 부르다", "pred": "仄", "reading": "胡到", "why": "名號의 號는 去; 平은 大呼·哭"}
+{"id": "P004331", "sense": "성씨 張", "pred": "平", "reading": "陟良", "why": "姓"}
+{"id": "P004332", "sense": "~를 위해", "pred": "仄", "reading": "于僞", "why": "助也"}
+{"id": "P004333", "sense": "펼쳐지다(동사)", "pred": "平", "reading": "普胡", "why": "鋪設也陳也, 동사; 去는 명사 店鋪 관례"}
+{"id": "P004334", "sense": "(줄을) 퉁기다", "pred": "平", "reading": "徒干", "why": "동사 彈; 去는 行丸(탄환)"}
+{"id": "P004335", "sense": "무겁다", "pred": "仄", "reading": "直隴", "why": "厚也, 무게"}
+{"id": "P004336", "sense": "토란", "pred": "仄", "reading": "王遇", "why": "蹲鴟; 平은 草盛皃"}
+{"id": "P004337", "sense": "(시를) 쓰다", "pred": "平", "reading": "杜奚", "why": "書題"}
+{"id": "P004338", "sense": "전하다(동사)", "pred": "平", "reading": "直攣", "why": "轉也; 去는 傳記·驛傳"}
+{"id": "P004339", "sense": "주량(명사)", "pred": "仄", "reading": "力讓", "why": "명사 量은 去; 平은 量度(동사)"}
+{"id": "P004340", "sense": "지나가다", "pred": "undecided", "reading": "", "why": "'지나다'의 過는 平·仄 통용"}
+{"id": "P004341", "sense": "~에 의해(피동)", "pred": "平", "reading": "薳支", "why": "피동 표지 爲는 平"}
+{"id": "P004342", "sense": "서로", "pred": "平", "reading": "息良", "why": "共也"}
+{"id": "P004343", "sense": "성씨 疏(疏廣·疏受)", "pred": "平", "reading": "所葅", "why": "又姓 漢有太子太傅疏廣"}
+{"id": "P004344", "sense": "작은 배(扁舟)", "pred": "平", "reading": "芳連", "why": "小舟"}
+{"id": "P004345", "sense": "서로", "pred": "平", "reading": "息良", "why": "共也"}
+{"id": "P004346", "sense": "지나가다", "pred": "undecided", "reading": "", "why": "'지나다'의 過는 平·仄 통용"}
+{"id": "P004347", "sense": "제비(燕頷)", "pred": "仄", "reading": "於甸", "why": "玄鳥也; 平은 국명"}
+{"id": "P004348", "sense": "막·바로(부사)", "pred": "仄", "reading": "之盛", "why": "正當也; 平은 正朔"}
+{"id": "P004349", "sense": "고운(노래)", "pred": "平", "reading": "舉喬", "why": "女字亦態"}
+{"id": "P004350", "sense": "(나를) 위로하려, 방향 부사", "pred": "平", "reading": "息良", "why": "부사 相"}
+{"id": "P004351", "sense": "중히 여기다", "pred": "仄", "reading": "直隴", "why": "厚也, 重視"}
+{"id": "P004352", "sense": "맡기다·~하게 두다", "pred": "平", "reading": "如林", "why": "堪也當也, 동사 任"}
+{"id": "P004353", "sense": "메다", "pred": "仄", "reading": "胡可", "why": "負荷也; 平은 연꽃"}
+{"id": "P004354", "sense": "보다", "pred": "undecided", "reading": "", "why": "平·去 모두 視의 뜻"}
+{"id": "P004355", "sense": "다만(부사)", "pred": "仄", "reading": "諸氏", "why": "부사 '다만'의 只는 관례상 上聲"}
+{"id": "P004356", "sense": "둑", "pred": "平", "reading": "都奚", "why": "명사 堤; 上은 滯也"}
+{"id": "P004357", "sense": "보다", "pred": "undecided", "reading": "", "why": "平·去 모두 視의 뜻"}
+{"id": "P004358", "sense": "다시·더(부사)", "pred": "仄", "reading": "古孟", "why": "부사 更은 去; 平은 代也改也"}
+{"id": "P004359", "sense": "여울", "pred": "平", "reading": "他干", "why": "水灘"}
+{"id": "P004360", "sense": "되다·삼다", "pred": "平", "reading": "薳支", "why": "作造爲也"}
+{"id": "P004361", "sense": "다시·더(부사)", "pred": "仄", "reading": "古孟", "why": "부사 更"}
+{"id": "P004362", "sense": "궁중(禁署)", "pred": "仄", "reading": "居蔭", "why": "宮禁·制也; 平은 勝也"}
+{"id": "P004363", "sense": "(잔을) 들다(稱觴)", "pred": "平", "reading": "處陵", "why": "舉也 계열 동사; 去는 稱意·저울"}
+{"id": "P004364", "sense": "나누다", "pred": "平", "reading": "府文", "why": "別也"}
+{"id": "P004365", "sense": "자못(부사)", "pred": "仄", "reading": "普火", "why": "부사 頗는 上; 平은 頭偏"}
+{"id": "P004366", "sense": "嶙峋, 깊은 벼랑", "pred": "平", "reading": "力珍", "why": "嶙峋深崖狀也"}
+{"id": "P004367", "sense": "밤의 경(更點)", "pred": "平", "reading": "古行", "why": "代也, 번갈아 드는 경점"}
+{"id": "P004368", "sense": "더욱(부사)", "pred": "仄", "reading": "古孟", "why": "부사 更"}
+{"id": "P004369", "sense": "그리워하다", "pred": "undecided", "reading": "", "why": "'생각·그리움'의 思는 平·仄 통용"}
+{"id": "P004370", "sense": "곧·이내", "pred": "平", "reading": "似宣", "why": "疾也"}
+{"id": "P004371", "sense": "四和香(섞어 맞춤)", "pred": "仄", "reading": "胡臥", "why": "섞어 맞추는 調和의 和는 去(百和香 관례)"}
+{"id": "P004372", "sense": "더욱(부사)", "pred": "仄", "reading": "古孟", "why": "부사 更"}
+{"id": "P004373", "sense": "금하다", "pred": "仄", "reading": "居蔭", "why": "制也止也"}
+{"id": "P004374", "sense": "줄기(兩行淚)", "pred": "平", "reading": "胡郎", "why": "列也"}
+{"id": "P004375", "sense": "지나다", "pred": "undecided", "reading": "", "why": "'지나다'의 過는 平·仄 통용"}
+{"id": "P004376", "sense": "걷다(行人)", "pred": "平", "reading": "戶庚", "why": "行步也"}
+{"id": "P004377", "sense": "흔들리다(飄搖)", "pred": "undecided", "reading": "", "why": "平 動也·去 搖動으로 뜻이 같음"}
+{"id": "P004378", "sense": "다만(부사)", "pred": "仄", "reading": "諸氏", "why": "부사 '다만'의 只는 관례상 上聲"}
+{"id": "P004379", "sense": "넘어서다", "pred": "undecided", "reading": "", "why": "'넘다'의 過는 平·仄 통용"}
+{"id": "P004380", "sense": "겹친(하늘)", "pred": "平", "reading": "直容", "why": "複也曡也"}
+{"id": "P004381", "sense": "빙빙 돌다", "pred": "undecided", "reading": "", "why": "平 還也·去 遶也, 문맥으로 갈리지 않음"}
+{"id": "P004382", "sense": "어렵다", "pred": "平", "reading": "那干", "why": "艱也; 去는 患也"}
+{"id": "P004383", "sense": "겸하다", "pred": "平", "reading": "古甜", "why": "并也"}
+{"id": "P004384", "sense": "화답하다", "pred": "仄", "reading": "胡臥", "why": "聲相應"}
+{"id": "P004385", "sense": "막·한창(부사)", "pred": "仄", "reading": "之盛", "why": "正當也"}
+{"id": "P004386", "sense": "길 가는 사람", "pred": "平", "reading": "戶庚", "why": "行步也"}
+{"id": "P004387", "sense": "소중히 여기다(珍重)", "pred": "仄", "reading": "直隴", "why": "厚也慎也"}
+{"id": "P004388", "sense": "겹치다(兼旬)", "pred": "平", "reading": "古甜", "why": "并也"}
+{"id": "P004389", "sense": "어찌(의문)", "pred": "平", "reading": "諾何", "why": "何也"}
+{"id": "P004390", "sense": "전해지다", "pred": "平", "reading": "直攣", "why": "轉也, 동사"}
+{"id": "P004391", "sense": "서로(不相干)", "pred": "平", "reading": "息良", "why": "共也"}
+{"id": "P004392", "sense": "어렵다", "pred": "平", "reading": "那干", "why": "艱也"}
+{"id": "P004393", "sense": "보다", "pred": "undecided", "reading": "", "why": "平·去 모두 視의 뜻"}
+{"id": "P004394", "sense": "대다·공급하다(동사)", "pred": "平", "reading": "九容", "why": "給也進也"}
+{"id": "P004395", "sense": "치적(治行, 명사)", "pred": "仄", "reading": "直吏", "why": "다스려진 상태·치적은 去; 동사 다스리다는 平"}
+{"id": "P004396", "sense": "멀어지다·소원해지다", "pred": "平", "reading": "所葅", "why": "遠也"}
+{"id": "P004397", "sense": "막다·대비하다", "pred": "undecided", "reading": "", "why": "平 防禦·去 守禦로 뜻이 같음"}
+{"id": "P004398", "sense": "낫다·이기다", "pred": "仄", "reading": "詩證", "why": "勝負·克也; 平은 任也"}
+{"id": "P004399", "sense": "(나를) 맞으려, 방향 부사", "pred": "平", "reading": "息良", "why": "부사 相"}
+{"id": "P004400", "sense": "보다", "pred": "undecided", "reading": "", "why": "平·去 모두 視의 뜻"}

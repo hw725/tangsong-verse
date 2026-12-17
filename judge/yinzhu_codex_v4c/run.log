@@ -1,0 +1,5 @@
+batch 00 rc=0 100/100 90s tokens 21,361
+batch 01 rc=0 100/100 85s tokens 47,346
+batch 02 rc=0 100/100 174s tokens 90,614
+batch 03 rc=0 100/100 91s tokens 34,537
+batch 04 rc=0 63/63 69s tokens 13,878

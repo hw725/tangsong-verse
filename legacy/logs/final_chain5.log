@@ -1,0 +1,23 @@
+12-16 23:27:04 점검 통과
+앞 최종판과 다름 ./figures/poem1_what_separates.png
+앞 최종판과 다름 ./figures/poem2_rhyme_trend.png
+앞 최종판과 다름 ./figures/poem3_author_curve.png
+앞 최종판과 다름 ./figures/poem4_robustness.png
+앞 최종판과 다름 ./figures/poem5_scatter_c.png
+앞 최종판과 다름 ./pailu/jiu_probe.json
+앞 최종판과 다름 ./pailu/strict_probe48.json
+앞 최종판과 다름 ./poem/bundle_sens.json
+앞 최종판과 다름 ./poem/pca.json
+앞 최종판과 다름 ./poem/results_A.json
+앞 최종판과 다름 ./poem/results_B.json
+앞 최종판과 다름 ./poem/run_meta.json
+앞 최종판과 다름 ./verify/conv_holdout.json
+앞 최종판과 다름 ./verify/gushi_check.json
+앞 최종판과 다름 ./verify/jinti_include.json
+앞 최종판과 다름 ./verify/poet_robustness_칠언절구.json
+앞 최종판과 다름 ./xiasan/period_xiasan.csv
+앞 최종판과 다름 ./xiasan/xiasan.json
+앞 최종판과 다름 ./zongtang/distances.csv
+앞 최종판과 다름 ./zongtang/zongtang.json
+12-17 00:14:37 결정성 통과: 3139 파일 같음. 앞 최종판과 다른 파일 20
+12-17 00:14:38 최종 원고: doc_rev/body_v6_final.md

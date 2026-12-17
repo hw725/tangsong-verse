@@ -1,0 +1,100 @@
+{"id": "P070549", "char": "看", "sense": "보다(길을 메워 鹵簿를 구경함)", "pred": "undecided", "reading": "", "why": "平 視也, 去는 又苦干切로 평성 쪽을 가리키는 참조뿐이라 뜻 구별이 없음. 視의 뜻으로는 시에서 平仄이 함께 쓰임"}
+{"id": "P070560", "char": "聽", "sense": "듣다(밤 까마귀 놀라는 소리를 자주 들음)", "pred": "undecided", "reading": "", "why": "平·去 모두 聆也. 「듣다」의 뜻에서는 두 독음이 함께 쓰임. 去의 待·從 뜻이 아님"}
+{"id": "P070570", "char": "聽", "sense": "듣다(서리 내린 밤 종소리를 고요히 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음. 聽從·聽任의 뜻이 아님"}
+{"id": "P070642", "char": "看", "sense": "보다(한가로이 물을 바라봄)", "pred": "undecided", "reading": "", "why": "視也의 뜻은 平·去 구별이 없음. 去는 상호 참조뿐"}
+{"id": "P070648", "char": "聽", "sense": "듣다(밤새 솔바람을 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P070659", "char": "看", "sense": "보다(달을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻으로 독음이 갈리지 않음"}
+{"id": "P070670", "char": "看", "sense": "보다(가며 고운 꽃을 봄)", "pred": "undecided", "reading": "", "why": "視也. 平·去의 뜻이 같음"}
+{"id": "P070682", "char": "看", "sense": "보다(볼 때)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070712", "char": "看", "sense": "보다(달 뜨는 것을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070729", "char": "看", "sense": "보다(거울을 들여다봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070739", "char": "看", "sense": "보다(등불 구경)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070795", "char": "聽", "sense": "듣다(새 노래를 곳곳에서 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음. 율격으로는 판정하지 않음"}
+{"id": "P070800", "char": "看", "sense": "보다(올챙이 구경)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070804", "char": "聽", "sense": "듣다(빗소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P070821", "char": "看", "sense": "보다(차마 볼 수 없음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070823", "char": "看", "sense": "보다(그대 보라)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070833", "char": "看", "sense": "보다(題額을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P070834", "char": "聽", "sense": "듣다(거문고 소리를 한 번 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P070926", "char": "聽", "sense": "듣다(누워 빗소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P070940", "char": "聽", "sense": "듣다(노래를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P070973", "char": "聽", "sense": "듣다(닭 울음소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P070994", "char": "看", "sense": "보다(서로 바라봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071001", "char": "看", "sense": "보다(날이 밝도록 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071008", "char": "看", "sense": "보다(醉旭의 글씨를 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071028", "char": "看", "sense": "보다(말 달리는 것을 구경함)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071045", "char": "看", "sense": "보다(밤새 달을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071047", "char": "看", "sense": "보다(올려다봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071056", "char": "看", "sense": "여기다(부귀를 뜬구름으로 봄)", "pred": "undecided", "reading": "", "why": "視也에서 넓어진 뜻이라 별도 독음이 없음"}
+{"id": "P071073", "char": "聽", "sense": "듣다(귀 기울여 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071079", "char": "看", "sense": "보다(보면 없는 듯함)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071081", "char": "看", "sense": "보다(그대 보라)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071123", "char": "看", "sense": "보다(서로 바라봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071148", "char": "看", "sense": "지키다·살피다(艾人에게 바깥문을 보게 함)", "pred": "undecided", "reading": "", "why": "廣韻에 看守의 뜻을 따로 둔 독음이 없음. 平은 視也, 去는 상호 참조뿐"}
+{"id": "P071165", "char": "看", "sense": "보다(울 때 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071216", "char": "看", "sense": "보다(題簽을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071307", "char": "聽", "sense": "듣다(읊는 소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071310", "char": "看", "sense": "여기다(한 푼으로도 치지 않음)", "pred": "undecided", "reading": "", "why": "視也에서 넓어진 뜻이라 별도 독음이 없음"}
+{"id": "P071312", "char": "看", "sense": "보다(북두 자루를 보지 않음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071353", "char": "看", "sense": "보다(책을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071367", "char": "聽", "sense": "듣다(산재의 빗소리로 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071368", "char": "看", "sense": "보다(갑 속 비녀를 보지 않음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071398", "char": "看", "sense": "보다(누워 산을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071423", "char": "聽", "sense": "듣다(꾀꼬리 소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071451", "char": "看", "sense": "보다(가며 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071475", "char": "看", "sense": "보다(처마 위 꽃을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071481", "char": "看", "sense": "보다(처음부터 훑어봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071510", "char": "看", "sense": "보다(달을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071612", "char": "看", "sense": "보다(꼼꼼히 읽어 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071621", "char": "聽", "sense": "듣다(노래를 들었음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071628", "char": "聽", "sense": "듣다(경을 듣지 않음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음. 聽從의 뜻이 아님"}
+{"id": "P071632", "char": "看", "sense": "보다(내 시를 가져다 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071636", "char": "看", "sense": "보다(눈물을 가리고 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071641", "char": "看", "sense": "보다(듣고 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071654", "char": "看", "sense": "보다(멀리 바라봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071668", "char": "聽", "sense": "듣다(실컷 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071684", "char": "看", "sense": "보다(이 물을 보라)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071685", "char": "看", "sense": "보다(코로 꽃을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071703", "char": "看", "sense": "보다(셀 수 없이 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071736", "char": "看", "sense": "보다(편지를 꺼내 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071738", "char": "看", "sense": "보다(혼자 읽음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071765", "char": "看", "sense": "보다(보아 하니)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071775", "char": "看", "sense": "보다(멱 감는 갈매기를 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071799", "char": "看", "sense": "보다(본 적 있음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071803", "char": "聽", "sense": "듣다(빗소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071823", "char": "聽", "sense": "듣다(낙숫물 소리가 드문드문 들림)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071829", "char": "看", "sense": "보다(본 일을 떠올림)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071851", "char": "看", "sense": "보다(누워 산을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071862", "char": "看", "sense": "보다(볼 필요 없음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071871", "char": "看", "sense": "여기다(들 주막으로 봄)", "pred": "undecided", "reading": "", "why": "視也에서 넓어진 뜻이라 별도 독음이 없음"}
+{"id": "P071887", "char": "聽", "sense": "듣다(다 들은 뒤)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071943", "char": "看", "sense": "보다(본 적 있음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071957", "char": "看", "sense": "보다(그림에 따라 살펴봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071959", "char": "看", "sense": "보다(문득 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P071982", "char": "聽", "sense": "듣다(숲새 소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P071996", "char": "看", "sense": "보다(읽기 어려움)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072007", "char": "看", "sense": "보다(산이 드러나는 것을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072023", "char": "看", "sense": "보다(취해서 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072037", "char": "看", "sense": "보다(동경을 보러 감)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072059", "char": "看", "sense": "보다(구경하는 사람)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072082", "char": "聽", "sense": "듣다(술 거르는 소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P072135", "char": "聽", "sense": "듣다(고요히 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P072141", "char": "看", "sense": "보다(化塔을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072149", "char": "聽", "sense": "듣다(누워 처마 물소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P072198", "char": "看", "sense": "보다(비로소 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072229", "char": "看", "sense": "보다(보시라)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072234", "char": "看", "sense": "보다(앉아서 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072238", "char": "聽", "sense": "듣다(빗소리를 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P072247", "char": "看", "sense": "보다(바람에 날리는 것을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072252", "char": "看", "sense": "보다(대나무를 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072263", "char": "看", "sense": "보다(훔쳐봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072266", "char": "看", "sense": "보다(낙천을 바라봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072299", "char": "看", "sense": "시험 삼아 해 보다(試作…看)", "pred": "undecided", "reading": "", "why": "보조사 看도 視也에서 나온 뜻이라 별도 독음이 없음"}
+{"id": "P072305", "char": "看", "sense": "보다(부처가 주먹 드는 것을 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072342", "char": "看", "sense": "보다(읊고 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072359", "char": "看", "sense": "보다(봐도 또렷하지 않음)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072405", "char": "聽", "sense": "듣다(차마 들을 수 없음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음"}
+{"id": "P072428", "char": "看", "sense": "보다(막 봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072436", "char": "看", "sense": "보다(서로 바라봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072453", "char": "看", "sense": "보다(되풀이해 살펴봄)", "pred": "undecided", "reading": "", "why": "視也. 뜻 구별 없음"}
+{"id": "P072456", "char": "聽", "sense": "듣다(귀 기울여 탄핵을 들음)", "pred": "undecided", "reading": "", "why": "聆也가 두 독음에 모두 있음. 聽從·待의 뜻이 아님"}

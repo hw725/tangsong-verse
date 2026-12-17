@@ -1,0 +1,10 @@
+batch 00 rc=0 50/50 77s
+batch 01 rc=0 50/50 57s
+batch 02 rc=0 50/50 70s
+batch 03 rc=0 50/50 50s
+batch 04 rc=0 50/50 55s
+batch 05 rc=0 50/50 100s
+batch 06 rc=0 50/50 99s
+batch 07 rc=0 50/50 95s
+batch 08 rc=0 50/50 84s
+batch 09 rc=0 13/13 62s

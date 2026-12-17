@@ -1,0 +1,100 @@
+{"id": "P077439", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "苦寒·苦旰 모두 視의 뜻(去聲 「又苦干切」)이라 뜻으로 가를 수 없음"}
+{"id": "P077471", "char": "看", "sense": "누워서 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077499", "char": "看", "sense": "일어나 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077598", "char": "看", "sense": "경전을 읽다", "pred": "undecided", "reading": "", "why": "看經도 보다의 뜻이고 두 독음의 뜻이 같음"}
+{"id": "P077602", "char": "看", "sense": "지켜보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077621", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077654", "char": "聽", "sense": "호가 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 他丁·他定 두 독음에 모두 있음"}
+{"id": "P077659", "char": "看", "sense": "누가 보랴", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077670", "char": "看", "sense": "곧 보게 되다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077675", "char": "看", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077680", "char": "看", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077718", "char": "聽", "sense": "노래를 들어 주다", "pred": "undecided", "reading": "", "why": "듣다(聆)의 뜻이라 두 독음에 모두 해당함"}
+{"id": "P077729", "char": "看", "sense": "저녁에 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077738", "char": "聽", "sense": "바람 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P077745", "char": "聽", "sense": "노래를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P077752", "char": "看", "sense": "달을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077761", "char": "看", "sense": "꽃을 구경하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077781", "char": "看", "sense": "일찍이 보았다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077796", "char": "看", "sense": "모란을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077806", "char": "看", "sense": "거미줄을 고요히 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077807", "char": "聽", "sense": "빗소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P077838", "char": "聽", "sense": "종소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P077842", "char": "看", "sense": "그림을 보라", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077877", "char": "看", "sense": "오리 치는 것을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077891", "char": "看", "sense": "곧 보게 되다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077917", "char": "聽", "sense": "꾀꼬리 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P077960", "char": "看", "sense": "너를 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P077979", "char": "聽", "sense": "물소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P077995", "char": "聽", "sense": "새소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078018", "char": "聽", "sense": "視聽, 듣는 감각", "pred": "undecided", "reading": "", "why": "듣는 일·청각이라 聆의 뜻이고 두 독음에 모두 해당함"}
+{"id": "P078021", "char": "看", "sense": "동쪽을 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078026", "char": "看", "sense": "눈을 구경하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078048", "char": "看", "sense": "산을 바라보는 누각", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078111", "char": "聽", "sense": "닭 울음을 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078129", "char": "看", "sense": "~로 여겨 보다", "pred": "undecided", "reading": "", "why": "看作도 보다의 뜻이고 두 독음의 뜻이 같음"}
+{"id": "P078178", "char": "看", "sense": "산을 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078211", "char": "看", "sense": "~로 여기다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078222", "char": "看", "sense": "看看, 머지않아", "pred": "undecided", "reading": "", "why": "보다에서 나온 부사이고 두 독음의 뜻이 같음"}
+{"id": "P078257", "char": "聽", "sense": "사람이 듣는 곳", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078288", "char": "看", "sense": "다투어 구경하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078291", "char": "看", "sense": "지켜보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078296", "char": "看", "sense": "보게 되다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078302", "char": "看", "sense": "일어나 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078363", "char": "聽", "sense": "꾀꼬리 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078379", "char": "看", "sense": "~로 보다·여기다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078415", "char": "看", "sense": "시험을 구경하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078419", "char": "看", "sense": "조수를 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078432", "char": "聽", "sense": "빗소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078441", "char": "看", "sense": "갠 날을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078448", "char": "看", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078463", "char": "看", "sense": "내려다보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078471", "char": "看", "sense": "바라보기를 두려워하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078482", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078487", "char": "聽", "sense": "울음소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078502", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078506", "char": "看", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078518", "char": "看", "sense": "북쪽을 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078578", "char": "看", "sense": "읊으며 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078588", "char": "聽", "sense": "듣기 좋다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078605", "char": "聽", "sense": "종소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078622", "char": "看", "sense": "가무를 구경하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078644", "char": "聽", "sense": "쥐 갉는 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078651", "char": "聽", "sense": "닭 울음을 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078689", "char": "看", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078707", "char": "看", "sense": "眼看, 곧", "pred": "undecided", "reading": "", "why": "보다에서 나온 말이고 두 독음의 뜻이 같음"}
+{"id": "P078735", "char": "看", "sense": "看取, 보라", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078764", "char": "聽", "sense": "학 울음을 함께 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078769", "char": "聽", "sense": "쥐 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078778", "char": "聽", "sense": "鹿鳴을 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078808", "char": "看", "sense": "문득 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078838", "char": "看", "sense": "차례로 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078850", "char": "看", "sense": "보라", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078855", "char": "聽", "sense": "새소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P078877", "char": "聽", "sense": "허락하다(聽許)", "pred": "仄", "reading": "他定", "why": "은혜로 속죄를 허락한다는 뜻이고, 聽從·聽許의 뜻은 去聲 他定切에만 있음"}
+{"id": "P078881", "char": "看", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078901", "char": "看", "sense": "곧 보게 되다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078904", "char": "看", "sense": "이름을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078912", "char": "看", "sense": "문득 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078935", "char": "看", "sense": "그대를 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078938", "char": "看", "sense": "책을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078964", "char": "看", "sense": "眼看, 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P078977", "char": "看", "sense": "구경하다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079000", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079006", "char": "看", "sense": "보러 오다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079067", "char": "聽", "sense": "노래를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P079091", "char": "聽", "sense": "설법을 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P079097", "char": "看", "sense": "약 화로를 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079098", "char": "聽", "sense": "빗소리를 듣다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P079114", "char": "看", "sense": "경전을 읽다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079144", "char": "看", "sense": "보니", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079148", "char": "看", "sense": "그대를 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079158", "char": "看", "sense": "풀을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079161", "char": "看", "sense": "보라", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079175", "char": "看", "sense": "산을 바라보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079194", "char": "看", "sense": "지켜보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079224", "char": "看", "sense": "산을 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079225", "char": "聽", "sense": "차마 듣지 못하다", "pred": "undecided", "reading": "", "why": "聆也는 두 독음에 모두 있음"}
+{"id": "P079253", "char": "看", "sense": "서로 마주 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079268", "char": "看", "sense": "곧 보게 되다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}
+{"id": "P079272", "char": "看", "sense": "본초서를 보다", "pred": "undecided", "reading": "", "why": "두 독음 모두 視의 뜻"}

@@ -1,0 +1,100 @@
+{"id":"P020928","sense":"약초 난간에 기대다(동사)","pred":"仄","reading":"蒲浪","why":"藥欄을 목적어로 취하는 의지·접근의 동사로, 방위 명사 旁과 구별한다."}
+{"id":"P020936","sense":"오직(부사)","pred":"平","reading":"章移","why":"倚를 한정하므로 專辝에 해당한다."}
+{"id":"P020947","sense":"취하여 때를 보내다(동사)","pred":"undecided","reading":"","why":"시간을 지나는 뜻으로 經과 度를 가르기 어렵다."}
+{"id":"P020954","sense":"그저(부사)","pred":"平","reading":"章移","why":"嗔을 배제하고 笑만을 한정하는 專辝이다."}
+{"id":"P020955","sense":"달마의 이름을 음역한 글자","pred":"平","reading":"莫婆","why":"達磨에서 摩와 통용하는 음역자로, 맷돌을 뜻하는 磑와 구별된다."}
+{"id":"P020961","sense":"다시(부사)","pred":"平","reading":"直容","why":"옛 가풍을 다시 드러낸다는 뜻으로 舉를 수식하는 반복의 複이다."}
+{"id":"P020972","sense":"남모르게 서서히(부사)","pred":"undecided","reading":"","why":"강물 자국이 눈에 띄지 않게 올라오는 뜻으로 두 독음 모두 藏에 통한다."}
+{"id":"P020975","sense":"지나가는(관형어)","pred":"undecided","reading":"","why":"過客은 길을 지나는 나그네로, 經과 度의 독음을 뜻으로 구별할 수 없다."}
+{"id":"P020985","sense":"거듭하여 더하다(동사)","pred":"仄","reading":"柱用","why":"重以는 앞의 즐거움에 물고기를 보는 즐거움을 더한다는 뜻으로 更爲에 해당한다."}
+{"id":"P020988","sense":"연기를 내뿜다(동사)","pred":"undecided","reading":"","why":"오리 모양 향로에서 연기를 뿜는 뜻으로 두 독음 모두 吹噓이다."}
+{"id":"P021067","sense":"보답하다(동사)","pred":"平","reading":"薳支","why":"爲報는 받은 선물에 대한 답례를 한다는 뜻으로 作에 해당한다."}
+{"id":"P021076","sense":"오직(부사)","pred":"平","reading":"章移","why":"知 이하의 행위만을 한정하는 專辝이다."}
+{"id":"P021089","sense":"축수하다(동사)","pred":"平","reading":"薳支","why":"爲壽는 술을 올려 장수를 축원하는 행위를 한다는 뜻으로 作에 해당한다."}
+{"id":"P021095","sense":"용의 수염(명사)","pred":"undecided","reading":"","why":"龍髯의 수염이라는 뜻은 두 독음에 공통된다."}
+{"id":"P021105","sense":"깎아 새기다(동사)","pred":"undecided","reading":"","why":"기왓조각을 깎아 벼루로 만드는 뜻이나 두 독음의 농기구 관련 풀이만으로 동사음을 확정하기 어렵다."}
+{"id":"P021115","sense":"인명 相如의 구성자","pred":"平","reading":"息良","why":"馬相如는 司馬相如를 가리키며 相如는 서로 같다는 뜻의 相을 쓰는 인명이다."}
+{"id":"P021121","sense":"값을 따지다(동사)","pred":"undecided","reading":"","why":"돈을 따지지 않는다는 뜻으로 평성과 거성에 모두 議가 있다."}
+{"id":"P021152","sense":"바람이 지나가다(동사)","pred":"undecided","reading":"","why":"바람이 벼루의 물 위를 지나는 뜻으로 經과 度를 구별할 수 없다."}
+{"id":"P021171","sense":"문을 두드리다(동사)","pred":"undecided","reading":"","why":"두드리는 행위는 두 독음의 擊에 공통되며 평성도 일반적인 타격에 쓰인다."}
+{"id":"P021174","sense":"제법 또는 조금(부사)","pred":"仄","reading":"普火","why":"聞의 정도를 나타내는 부사로, 頭偏의 평성과 구별되는 통상적인 상성 독음이다."}
+{"id":"P021180","sense":"사람을 제약하다(동사)","pred":"仄","reading":"居蔭","why":"白髮이 사람의 행동을 제약한다는 뜻으로 制·止에 해당한다."}
+{"id":"P021187","sense":"형벌로 땔나무를 바치다(동사)","pred":"undecided","reading":"","why":"鬼薪의 노역으로 땔나무를 운반해 바치는 뜻은 委輸와 送에 모두 통한다."}
+{"id":"P021205","sense":"국화철이 지나다(동사)","pred":"undecided","reading":"","why":"국화철이 지나고 매화철이 오기 전이라는 뜻으로 두 독음이 가능하다."}
+{"id":"P021260","sense":"시간이 경과하다(동사)","pred":"undecided","reading":"","why":"중양절이 지난 지 이십 일이라는 뜻으로 經과 度를 구별할 수 없다."}
+{"id":"P021264","sense":"장수 이름 倴僝의 구성자","pred":"undecided","reading":"","why":"楚材와 대구를 이루는 인명으로, 惡罵와 見·具라는 일반 자의로 음을 정할 수 없다."}
+{"id":"P021271","sense":"열매에 구멍이 나다(동사)","pred":"平","reading":"昌緣","why":"萍破와 대구를 이루어 새가 쪼아 열매에 구멍이 난 상태를 나타내므로 孔에 해당한다."}
+{"id":"P021279","sense":"사향노루가 지나가다(동사)","pred":"undecided","reading":"","why":"숲속을 지나는 뜻으로 經과 度가 모두 가능하다."}
+{"id":"P021296","sense":"무지개(명사)","pred":"undecided","reading":"","why":"쏟아지는 물을 무지개에 비유했으며 세 독음 모두 虹의 뜻에 통한다."}
+{"id":"P021305","sense":"능가하다(동사)","pred":"仄","reading":"古臥","why":"蒲家의 공부를 뛰어넘는다는 비교의 뜻으로 越에 해당한다."}
+{"id":"P021316","sense":"능가하다(동사)","pred":"仄","reading":"古臥","why":"蒼柏보다 뛰어나다는 뜻으로 다음 구의 勝似와 호응하며 越에 해당한다."}
+{"id":"P021328","sense":"날개가 펼쳐지다(동사)","pred":"undecided","reading":"","why":"자고새 날개가 펼쳐진 모양으로 두 독음 모두 張施이다."}
+{"id":"P021334","sense":"옷 곁에 붙다(동사)","pred":"仄","reading":"蒲浪","why":"銀魚가 老萊衣에 붙어 있다는 뜻으로 대상을 취하는 의지·접근의 동사이다."}
+{"id":"P021365","sense":"天의 오자로 의심되는 글자","pred":"undecided","reading":"","why":"天帝座라야 道家山과 자연스럽게 대응하며 제시된 夭의 어느 뜻도 문맥에 맞지 않는다."}
+{"id":"P021380","sense":"실정을 넘어서다(동사)","pred":"仄","reading":"古臥","why":"過情은 실제보다 지나친 명성을 뜻하므로 한도를 초과하는 越에 해당한다."}
+{"id":"P021382","sense":"몇 해를 보내다(동사)","pred":"undecided","reading":"","why":"인간 세상에서 세월을 지내는 뜻으로 經과 度를 구별할 수 없다."}
+{"id":"P021406","sense":"그저(부사)","pred":"平","reading":"章移","why":"예전과 같은 어리석음일 뿐이라고 한정하는 專辝이다."}
+{"id":"P021436","sense":"험준하게 솟다(형용사)","pred":"undecided","reading":"","why":"두 산의 험준함을 나타내어 險과 峻巉의 의미가 겹친다."}
+{"id":"P021453","sense":"지나가는 때나 대목(동사)","pred":"undecided","reading":"","why":"過處에서 지나간다는 뜻만으로는 평성과 거성을 구별하기 어렵다."}
+{"id":"P021454","sense":"그저(부사)","pred":"平","reading":"章移","why":"章貢이 가깝다고만 생각했다는 뜻으로 言을 한정하는 專辝이다."}
+{"id":"P021456","sense":"누구를 위하여(개사)","pred":"仄","reading":"于僞","why":"誰爲를 爲誰의 도치로 보아 산에서 내려와 돌아온 대상이나 이유를 나타내는 개사로 읽는다."}
+{"id":"P021466","sense":"예상하다(동사)","pred":"仄","reading":"力弔","why":"누가 올해의 온갖 감회를 예상했겠느냐는 뜻으로 추측하는 料度에 해당한다."}
+{"id":"P021512","sense":"대숲을 통과하다(동사)","pred":"平","reading":"昌緣","why":"긴 대나무 숲 사이로 더 들어가는 이동을 나타내므로 通에 해당한다."}
+{"id":"P021530","sense":"오직(부사)","pred":"平","reading":"章移","why":"남아 있는 것이 시선의 무덤뿐임을 한정하는 專辝이다."}
+{"id":"P021553","sense":"곱사등이(명사)","pred":"undecided","reading":"","why":"佝僂는 등이 굽은 사람을 가리키며 傴僂와 僂傴疾의 뜻이 겹친다."}
+{"id":"P021563","sense":"오직(부사)","pred":"平","reading":"章移","why":"근심할 대상을 재능과 업적이 없음에 한정하는 專辝이다."}
+{"id":"P021565","sense":"담 너머로 넘어가다(방향보어)","pred":"undecided","reading":"","why":"拋過는 담을 넘어 뻗는 움직임으로, 넘거나 지나는 뜻의 두 독음이 가능하다."}
+{"id":"P021574","sense":"단지(부사)","pred":"平","reading":"章移","why":"독서에 필요한 시간을 三冬으로 한정하는 專辝이다."}
+{"id":"P021578","sense":"그대가 쓰도록 내주다(동사)","pred":"undecided","reading":"","why":"饒君用은 상대에게 사용을 허용하거나 양보한다는 뜻으로 두 益 계열 풀이에서 독음이 갈리지 않는다."}
+{"id":"P021579","sense":"나이가 예순을 넘다(동사)","pred":"undecided","reading":"","why":"예순이라는 나이의 경계를 지났다는 뜻으로 시간의 경과와 수량 초과를 명확히 가르기 어렵다."}
+{"id":"P021588","sense":"우선 잠시(부사)","pred":"仄","reading":"七也","why":"且復은 당분간 다시 소를 먹이겠다는 뜻으로 잠정성을 나타내는 且의 통상적인 상성 독음이다."}
+{"id":"P021591","sense":"오직(부사)","pred":"平","reading":"章移","why":"여러 바람 가운데 炎風만을 한정하는 專辝이다."}
+{"id":"P021599","sense":"예상하다(동사)","pred":"仄","reading":"力弔","why":"뜻밖의 만남을 어찌 예상했겠느냐는 뜻으로 추측하는 料度에 해당한다."}
+{"id":"P021620","sense":"다만(부사)","pred":"平","reading":"章移","why":"앞의 소망에 이어 염려하는 한 가지를 한정하는 專辝이다."}
+{"id":"P021643","sense":"버들 사이를 날아 지나다(동사)","pred":"平","reading":"昌緣","why":"새가 푸른 버들 사이를 통과하는 이동이므로 通에 해당한다."}
+{"id":"P021664","sense":"늙음이 지나치다(상태보어)","pred":"仄","reading":"古臥","why":"老過는 남보다 나이가 많아 정도를 넘어섰음을 나타내므로 越에 해당한다."}
+{"id":"P021667","sense":"자못(부사)","pred":"仄","reading":"普火","why":"同의 정도를 나타내는 부사로 頭偏과 구별되는 통상적인 상성 독음이다."}
+{"id":"P021721","sense":"오직(부사)","pred":"平","reading":"章移","why":"적막함을 함께하는 것이 매미뿐이라고 한정하는 專辝이다."}
+{"id":"P021739","sense":"오직(부사)","pred":"平","reading":"章移","why":"앞 구의 惟와 대응하여 동료 가운데 公만 남았다고 한정하는 專辝이다."}
+{"id":"P021740","sense":"무지개로 만든 옷의 무지개(명사)","pred":"undecided","reading":"","why":"霓裳은 무지개 빛깔의 옷을 뜻하며 虹이라는 의미가 세 독음에 공통된다."}
+{"id":"P021768","sense":"무지개(명사)","pred":"undecided","reading":"","why":"두 줄기 폭포를 무지개에 비유했으며 지명음은 배제되지만 戶公과 古巷은 같은 무지개 뜻에 쓰인다."}
+{"id": "P020932", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P020933", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P020977", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P020999", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021000", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021011", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021063", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021070", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021077", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021091", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021113", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021129", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021169", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021188", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021195", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021222", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021290", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021351", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021363", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021392", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021393", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021426", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021443", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021461", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021464", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021469", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021471", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021486", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021516", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021517", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021528", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021544", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021556", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021567", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021595", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021691", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021724", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021742", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021767", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}
+{"id": "P021772", "sense": "자유독음 제외(看·聽, 왕력 12.6)", "pred": "free_skip", "reading": "", "why": "judge_all skip-chars 제외"}

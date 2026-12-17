@@ -1,0 +1,100 @@
+{"id": "P059529", "sense": "듣다(바람 부는 숲 소리를 듣다)", "pred": "undecided", "reading": "", "why": "平 他丁·仄 他定 두 독음 모두 釋義에 聆也가 있다. 「듣다」 뜻으로는 독음이 갈리지 않는다"}
+{"id": "P059535", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "平 苦寒은 視也이고 去 苦旰은 상호 참조뿐이다. 「보다」 뜻은 두 독음에 같다"}
+{"id": "P059542", "sense": "(수를) 보다", "pred": "undecided", "reading": "", "why": "看의 「보다」 뜻은 平·去 독음에 같다"}
+{"id": "P059562", "sense": "보다(산 아래에서 보면)", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059608", "sense": "누워서 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059610", "sense": "지켜보다·두고 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 독음이 뜻으로 갈리지 않는다"}
+{"id": "P059611", "sense": "보다(저것들을 보라)", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059613", "sense": "(사람들이) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059616", "sense": "(저녁 무지개를) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059618", "sense": "(노래를) 듣다", "pred": "undecided", "reading": "", "why": "두 독음 모두 聆也라 「듣다」로는 갈리지 않는다"}
+{"id": "P059648", "sense": "(설법을) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P059655", "sense": "(바람과 안개를) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059710", "sense": "(제비가 돌아오는 것을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059720", "sense": "다시 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059728", "sense": "天聽, 임금의 들음(명사)", "pred": "undecided", "reading": "", "why": "명사 「들음」이 특정 독음으로 정해진다는 근거가 釋義에 없다. 두 독음 모두 聆也다"}
+{"id": "P059733", "sense": "(호령을) 따르다·복종하다", "pred": "仄", "reading": "他定", "why": "聽從·순종의 聽은 去聲이다. 去 독음 釋義의 待也·謀也 계열에 해당한다"}
+{"id": "P059739", "sense": "(새 꾀꼬리 소리를) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P059760", "sense": "귀 기울여 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P059762", "sense": "누워서 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P059764", "sense": "(그림자를) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059791", "sense": "(그대가 떠나는 것을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059802", "sense": "일어나 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P059847", "sense": "보다·여기다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059877", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059888", "sense": "듣다(들려오다)", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P059902", "sense": "(버들 빛을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059910", "sense": "(봄 얼음을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059941", "sense": "(나는 새를) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P059973", "sense": "와서 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060006", "sense": "보다(몇 번이나 볼까)", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060027", "sense": "보게 하다·읽다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060033", "sense": "(구름을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060039", "sense": "누워서 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060066", "sense": "두루 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060072", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060100", "sense": "누가 보랴", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060101", "sense": "보라·곧(看即)", "pred": "undecided", "reading": "", "why": "보는 뜻에서 나온 용법이라 독음이 뜻으로 갈리지 않는다"}
+{"id": "P060130", "sense": "시험 삼아 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060136", "sense": "조용히 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060150", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060169", "sense": "(사람을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060182", "sense": "볼 것", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060190", "sense": "(삼성을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060267", "sense": "듣기 좋다·듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060313", "sense": "(비석을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060319", "sense": "(그대가) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060333", "sense": "(학 울음을) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060384", "sense": "보다(차츰 보게 되다)", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060392", "sense": "멀리서 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060419", "sense": "보고 들음(觀聽, 명사)", "pred": "undecided", "reading": "", "why": "명사 「들음」이 특정 독음으로 정해진다는 근거가 없다. 두 독음 모두 聆也다"}
+{"id": "P060460", "sense": "우러러보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060496", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060518", "sense": "돌면서 보다·살피다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060534", "sense": "(단풍을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060544", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060597", "sense": "보기에", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060602", "sense": "다 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060608", "sense": "보라", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060614", "sense": "눈으로 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060615", "sense": "(간언을) 잘 받아들이다", "pred": "仄", "reading": "他定", "why": "聽從·聽受의 聽은 去聲이다. 듣고 따르는 뜻이라 去 독음 계열에 해당한다"}
+{"id": "P060626", "sense": "잠시 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060651", "sense": "몇 번 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060693", "sense": "함께 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060744", "sense": "와서 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060766", "sense": "누워서 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060769", "sense": "(주역을) 늘 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060789", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060829", "sense": "(날씨를) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060851", "sense": "살펴보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060877", "sense": "(강의를) 함께 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060881", "sense": "(꽃을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060893", "sense": "(고목을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060902", "sense": "가서 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060911", "sense": "다투어 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060935", "sense": "(말에 오르는 것을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060940", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060949", "sense": "누워서 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P060989", "sense": "(눈 오는 소리를) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P060994", "sense": "(경전을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061039", "sense": "(서산을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061044", "sense": "(찬비 소리를) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P061054", "sense": "저물녘에 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061085", "sense": "(거울을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061087", "sense": "보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061102", "sense": "(구름을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061130", "sense": "(부쳐 보내) 보게 하다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061150", "sense": "(거문고를) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P061152", "sense": "자세히 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P061155", "sense": "(물소리를) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P061162", "sense": "(강 달을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061187", "sense": "보다·지키며 지내다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다. 看守로 보더라도 廣韻 釋義로는 갈리지 않는다"}
+{"id": "P061189", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061194", "sense": "(베갯머리 소리를) 듣다", "pred": "undecided", "reading": "", "why": "듣는 뜻이라 두 독음 모두 聆也다"}
+{"id": "P061216", "sense": "보라", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061223", "sense": "(모란을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061232", "sense": "펼쳐 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061238", "sense": "(달을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061286", "sense": "(장난하는 것을) 늘 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061296", "sense": "(구름을) 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}
+{"id": "P061302", "sense": "앉아서 보다", "pred": "undecided", "reading": "", "why": "보는 뜻이라 平·去 독음에 같다"}

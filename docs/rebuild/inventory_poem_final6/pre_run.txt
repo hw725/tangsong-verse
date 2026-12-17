@@ -1,0 +1,4 @@
+count_judged_orphans rc=0 12s
+count_poem_extra_checks rc=0 24s
+count_outside_dup rc=0 40s
+count_poem_inventory rc=0 112s

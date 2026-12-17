@@ -1,0 +1,100 @@
+{"id": "P011901", "sense": "바람이 불다(동사)", "pred": "平", "reading": "昌垂", "why": "吹噓 동사 뜻, 去聲은 鼓吹 명사"}
+{"id": "P011902", "sense": "앞서 몰다, 先驅", "pred": "平", "reading": "豈俱", "why": "驅馳也, 去聲은 뜻 없는 又音뿐"}
+{"id": "P011903", "sense": "길을 가다(行邁)", "pred": "平", "reading": "戶庚", "why": "行步也往也"}
+{"id": "P011904", "sense": "대답하다(唯諾)", "pred": "仄", "reading": "以水", "why": "諾也, 응답하는 말"}
+{"id": "P011905", "sense": "다시·또(부사)", "pred": "仄", "reading": "古孟", "why": "부사 更은 去聲이 일반 破讀"}
+{"id": "P011906", "sense": "갈 곳 몰라 헤매는 모양(倀倀)", "pred": "平", "reading": "褚羊", "why": "失道皃, 첩어 단독 용법. 去聲은 朚倀 복합어"}
+{"id": "P011907", "sense": "깃대·당번(旛幢) 명사", "pred": "平", "reading": "宅江", "why": "旛幢, 去聲은 后妃車幰"}
+{"id": "P011908", "sense": "襜褕(홑옷)", "pred": "平", "reading": "處占", "why": "襜褕蔽膝"}
+{"id": "P011909", "sense": "훨씬 낫다(絕勝)", "pred": "仄", "reading": "詩證", "why": "勝負·克也, 낫다 뜻"}
+{"id": "P011910", "sense": "몫·분수(百一分)", "pred": "仄", "reading": "扶問", "why": "分劑, 명사 몫은 去聲"}
+{"id": "P011911", "sense": "산을 몰다(동사)", "pred": "平", "reading": "豈俱", "why": "驅馳也"}
+{"id": "P011912", "sense": "서로(부사)", "pred": "平", "reading": "息良", "why": "共也, 상호 부사"}
+{"id": "P011913", "sense": "나누다(동사)", "pred": "平", "reading": "府文", "why": "賦也與也別也"}
+{"id": "P011914", "sense": "지나가다(過客)", "pred": "undecided", "reading": "", "why": "지나다 뜻은 平仄 겸용, 지침상 미정"}
+{"id": "P011915", "sense": "~이 되다·삼다", "pred": "平", "reading": "薳支", "why": "作造爲也, 助也(위하여) 아님"}
+{"id": "P011916", "sense": "걸으며(行歌)", "pred": "平", "reading": "戶庚", "why": "行步也"}
+{"id": "P011917", "sense": "다시(부사)", "pred": "仄", "reading": "古孟", "why": "부사 更은 去聲"}
+{"id": "P011918", "sense": "성씨 阮", "pred": "仄", "reading": "虞遠", "why": "姓出陳留, 平聲은 지명 五阮"}
+{"id": "P011919", "sense": "밤 시각(殘更)", "pred": "平", "reading": "古行", "why": "更點은 代也 계열 平聲"}
+{"id": "P011920", "sense": "줄로 나누다(동사)", "pred": "平", "reading": "府文", "why": "別也, 동사"}
+{"id": "P011921", "sense": "떨쳐 일으키다", "pred": "仄", "reading": "章刃", "why": "奮也舉也, 平聲은 釋義 없음"}
+{"id": "P011922", "sense": "무겁다·중하다(형용)", "pred": "仄", "reading": "直隴", "why": "厚也慎也, 형용사"}
+{"id": "P011923", "sense": "재주·풍조(才調)", "pred": "仄", "reading": "徒弔", "why": "韻調, 명사"}
+{"id": "P011924", "sense": "다만(부사)", "pred": "undecided", "reading": "", "why": "平 專辝·上 語辤 구분이 부사 只와 맞물리지 않고 시에서 두 음 모두 쓰임"}
+{"id": "P011925", "sense": "분수·운명(分)", "pred": "仄", "reading": "扶問", "why": "名分·분수 명사는 去聲"}
+{"id": "P011926", "sense": "온화하다(晴和)", "pred": "平", "reading": "戶戈", "why": "和順也, 형용사"}
+{"id": "P011927", "sense": "보다(동사)", "pred": "平", "reading": "古丸", "why": "視也, 去聲은 樓觀 명사"}
+{"id": "P011928", "sense": "성씨 칭호(郗氏)", "pred": "仄", "reading": "承紙", "why": "氏族"}
+{"id": "P011929", "sense": "서로", "pred": "平", "reading": "息良", "why": "共也"}
+{"id": "P011930", "sense": "어렵다", "pred": "平", "reading": "那干", "why": "艱也"}
+{"id": "P011931", "sense": "길 가다(行役)", "pred": "平", "reading": "戶庚", "why": "往也"}
+{"id": "P011932", "sense": "늘·오래(부사)", "pred": "平", "reading": "直良", "why": "常也永也"}
+{"id": "P011933", "sense": "밤 시각(五更)", "pred": "平", "reading": "古行", "why": "更點 平聲"}
+{"id": "P011934", "sense": "제외하다(除却)", "pred": "平", "reading": "直魚", "why": "去也, 일반 동사. 去聲은 詩 日月其除 특용"}
+{"id": "P011935", "sense": "물결(명사)", "pred": "仄", "reading": "來宕", "why": "波浪, 平聲은 滄浪 수명"}
+{"id": "P011936", "sense": "~와 함께(접속)", "pred": "平", "reading": "戶戈", "why": "섞어 맞추거나 응답하는 뜻 아님"}
+{"id": "P011937", "sense": "장차(부사)", "pred": "平", "reading": "即良", "why": "辝也, 將帥 아님"}
+{"id": "P011938", "sense": "밤 시각(更深)", "pred": "平", "reading": "古行", "why": "更點 平聲"}
+{"id": "P011939", "sense": "길다(長星, 혜성)", "pred": "平", "reading": "直良", "why": "길다 형용"}
+{"id": "P011940", "sense": "풍표·자태(素標)", "pred": "平", "reading": "甫遙", "why": "舉也, 드러난 표지. 上聲은 木末"}
+{"id": "P011941", "sense": "경전 주해(程氏傳)", "pred": "仄", "reading": "直戀", "why": "訓也, 傳示後人 명사"}
+{"id": "P011942", "sense": "원망하다(동사)", "pred": "仄", "reading": "於願", "why": "恨也恚也, 平聲은 怨讎 명사"}
+{"id": "P011943", "sense": "앞에서 맴돌다", "pred": "undecided", "reading": "", "why": "平 還也와 去 遶也 모두 맴돎·돎에 닿아 문맥으로 못 가름"}
+{"id": "P011944", "sense": "걷다·순행(行宮)", "pred": "平", "reading": "戶庚", "why": "往也"}
+{"id": "P011945", "sense": "간곡한 모양(諄諄)", "pred": "平", "reading": "章倫", "why": "誠懇皃, 첩어 형용"}
+{"id": "P011946", "sense": "어렵다", "pred": "平", "reading": "那干", "why": "艱也"}
+{"id": "P011947", "sense": "막다·경계하다", "pred": "undecided", "reading": "", "why": "平 防禦·去 守禦 뜻이 같음"}
+{"id": "P011948", "sense": "보다", "pred": "undecided", "reading": "", "why": "平 視也, 去聲은 又音뿐, 뜻 같음"}
+{"id": "P011949", "sense": "가로막다", "pred": "undecided", "reading": "", "why": "平·去 모두 隔也"}
+{"id": "P011950", "sense": "생각하다", "pred": "undecided", "reading": "", "why": "생각 뜻 平仄 겸용, 지침상 미정"}
+{"id": "P011951", "sense": "낫다", "pred": "仄", "reading": "詩證", "why": "克也"}
+{"id": "P011952", "sense": "지나가다", "pred": "undecided", "reading": "", "why": "지나다 뜻 平仄 겸용"}
+{"id": "P011953", "sense": "짙다·무겁다", "pred": "仄", "reading": "直隴", "why": "厚也, 형용사"}
+{"id": "P011954", "sense": "듣다", "pred": "undecided", "reading": "", "why": "平·去 모두 聆也"}
+{"id": "P011955", "sense": "곧·금세(부사)", "pred": "平", "reading": "似宣", "why": "疾也"}
+{"id": "P011956", "sense": "넓이 단위(頃)", "pred": "仄", "reading": "去潁", "why": "田百畝也"}
+{"id": "P011957", "sense": "~때문에", "pred": "仄", "reading": "于僞", "why": "助也·위하여, 인과 개사 去聲"}
+{"id": "P011958", "sense": "나물을 캐다", "pred": "平", "reading": "吐彫", "why": "挑撥, 上聲은 挑戰·弄"}
+{"id": "P011959", "sense": "오직", "pred": "平", "reading": "以追", "why": "獨也"}
+{"id": "P011960", "sense": "줄(柳行)", "pred": "平", "reading": "胡郎", "why": "伍也列也"}
+{"id": "P011961", "sense": "縱橫", "pred": "平", "reading": "即容", "why": "縱橫也"}
+{"id": "P011962", "sense": "어렵다", "pred": "平", "reading": "那干", "why": "艱也"}
+{"id": "P011963", "sense": "추억하다", "pred": "undecided", "reading": "", "why": "생각 뜻 平仄 겸용"}
+{"id": "P011964", "sense": "길어지다(낮)", "pred": "平", "reading": "直良", "why": "길다 뜻, 자라다·어른 아님"}
+{"id": "P011965", "sense": "길다·오래다", "pred": "平", "reading": "直良", "why": "久也遠也"}
+{"id": "P011966", "sense": "보다", "pred": "undecided", "reading": "", "why": "平·去 뜻 같음"}
+{"id": "P011967", "sense": "심다", "pred": "平", "reading": "祖才", "why": "種也, 去聲은 築牆板"}
+{"id": "P011968", "sense": "높고 휘청한 모양(嵬峨)", "pred": "undecided", "reading": "", "why": "平 崔嵬·上 山皃 모두 높은 모양, 뜻으로 못 가름"}
+{"id": "P011969", "sense": "관직 拾遺(빠진 것 줍기)", "pred": "平", "reading": "以追", "why": "失也, 贈也 아님"}
+{"id": "P011970", "sense": "드물다·소원하다", "pred": "平", "reading": "所葅", "why": "遠也, 去聲은 記也"}
+{"id": "P011971", "sense": "받침·버팀", "pred": "undecided", "reading": "", "why": "平·上 모두 所以正弓, 뜻 같음"}
+{"id": "P011972", "sense": "경전 주해(經傳)", "pred": "仄", "reading": "直戀", "why": "訓也, 傳 명사"}
+{"id": "P011973", "sense": "역사·객사(傳舍)", "pred": "仄", "reading": "知戀", "why": "郵馬, 人所止息"}
+{"id": "P011974", "sense": "어렵다", "pred": "平", "reading": "那干", "why": "艱也"}
+{"id": "P011975", "sense": "다니다", "pred": "平", "reading": "戶庚", "why": "行步也"}
+{"id": "P011976", "sense": "흥취(명사)", "pred": "仄", "reading": "許應", "why": "흥취 명사는 去聲, 平聲은 起也"}
+{"id": "P011977", "sense": "빨래하는 할미(漂母)", "pred": "仄", "reading": "匹妙", "why": "水中打絮 韓信寄食於漂母"}
+{"id": "P011978", "sense": "지나가는(過雁)", "pred": "undecided", "reading": "", "why": "지나다 뜻 平仄 겸용"}
+{"id": "P011979", "sense": "잠기다(沈湘)", "pred": "平", "reading": "直深", "why": "沒也"}
+{"id": "P011980", "sense": "다만(부사)", "pred": "undecided", "reading": "", "why": "平 專辝·上 語辤 구분이 부사와 맞물리지 않음"}
+{"id": "P011981", "sense": "~이 되다", "pred": "平", "reading": "薳支", "why": "作造爲也"}
+{"id": "P011982", "sense": "즐겨 놀다", "pred": "平", "reading": "許其", "why": "一曰游也, 去聲은 美姿顏"}
+{"id": "P011983", "sense": "겪다·지나다(更歷)", "pred": "平", "reading": "古行", "why": "代也, 경과의 뜻"}
+{"id": "P011984", "sense": "더욱(부사)", "pred": "仄", "reading": "古孟", "why": "부사 更 去聲"}
+{"id": "P011985", "sense": "타다(동사)", "pred": "平", "reading": "式招", "why": "火也然也, 去聲은 放火 野燒 명사"}
+{"id": "P011986", "sense": "乘除(늘고 줆)", "pred": "平", "reading": "食陵", "why": "동사 계열, 車乘 아님"}
+{"id": "P011987", "sense": "뚫고 지나다", "pred": "undecided", "reading": "", "why": "平 通也·去 貫也 뜻 겹침"}
+{"id": "P011988", "sense": "불다(동사)", "pred": "平", "reading": "昌垂", "why": "吹噓"}
+{"id": "P011989", "sense": "타다(琴)", "pred": "平", "reading": "徒干", "why": "동사, 去聲은 行丸 명사"}
+{"id": "P011990", "sense": "험하다·어렵다", "pred": "平", "reading": "那干", "why": "艱也, 患難 명사 아님"}
+{"id": "P011991", "sense": "~을 가지고(개사)", "pred": "平", "reading": "即良", "why": "將帥 아님"}
+{"id": "P011992", "sense": "논의(명사)", "pred": "仄", "reading": "盧困", "why": "議論 명사 去聲"}
+{"id": "P011993", "sense": "심다", "pred": "平", "reading": "祖才", "why": "種也"}
+{"id": "P011994", "sense": "감돌다(繚繞)", "pred": "仄", "reading": "力小", "why": "繚繞纏也, 平聲은 繚綾"}
+{"id": "P011995", "sense": "견디다(不勝)", "pred": "平", "reading": "識蒸", "why": "任也"}
+{"id": "P011996", "sense": "흔들다", "pred": "undecided", "reading": "", "why": "平 動也·去 搖動 뜻 같음"}
+{"id": "P011997", "sense": "더욱(부사)", "pred": "仄", "reading": "古孟", "why": "風難靜과 대구, 부사 更"}
+{"id": "P011998", "sense": "지나다·들르다", "pred": "undecided", "reading": "", "why": "지나다 뜻 平仄 겸용"}
+{"id": "P011999", "sense": "서로", "pred": "平", "reading": "息良", "why": "共也"}
+{"id": "P012000", "sense": "서로", "pred": "平", "reading": "息良", "why": "共也"}

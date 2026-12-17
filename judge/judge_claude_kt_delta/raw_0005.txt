@@ -1,0 +1,86 @@
+{"id": "D017055", "sense": "맡기다·내버려 두다(聽任), 그가 바꾸는 대로 둠", "pred": "仄", "reading": "他定", "why": "去聲 釋義 「待也」·聽任·聽從 계열. 「渠가 고치는 대로 맡겨 둔다」는 뜻이라 귀로 듣는 聆 뜻이 아님"}
+{"id": "D017068", "sense": "말 울음소리를 듣다", "pred": "undecided", "reading": "", "why": "聆(듣다) 뜻. 『廣韻』 平·去 두 독음 모두 「聆也」라 뜻으로 독음을 가를 수 없음"}
+{"id": "D017122", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "보다(視) 뜻. 去聲 苦旰은 平聲을 가리키는 상호 참조뿐이고 뜻 구별이 없음"}
+{"id": "D017133", "sense": "꽃을 누가 볼까(감상하다)", "pred": "undecided", "reading": "", "why": "視 뜻. 두 독음의 뜻이 같음"}
+{"id": "D017150", "sense": "붕새가 날아오르는 것을 보다(지켜보다)", "pred": "undecided", "reading": "", "why": "視 뜻. 平·去 뜻 구별이 없음"}
+{"id": "D017158", "sense": "전서(篆書)를 살펴보다", "pred": "undecided", "reading": "", "why": "視 뜻. 두 독음의 뜻이 같음"}
+{"id": "D017162", "sense": "와서 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017236", "sense": "시름겹게 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017237", "sense": "석양을 보려 하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017374", "sense": "꽃을 구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017400", "sense": "달이 뜨는 것을 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017484", "sense": "시권을 읽어 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017493", "sense": "밤 깊어 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D017505", "sense": "다투어 구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017517", "sense": "그대 보라(권유하며 보게 함)", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017584", "sense": "피리 소리를 끝까지 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D017638", "sense": "문득 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017663", "sense": "들판에서 사람이 작게 보이다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017796", "sense": "눈으로 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017878", "sense": "주역을 읽다(보다)", "pred": "undecided", "reading": "", "why": "視·읽어 봄 뜻. 뜻 구별이 없음"}
+{"id": "D017881", "sense": "소매에 손 넣고 (책을) 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017884", "sense": "보니 아직 남아 있다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D017943", "sense": "(새 시를) 들었던 일을 떠올리다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D017976", "sense": "그대를 보니", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018014", "sense": "천천히 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018016", "sense": "고요히 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018044", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018066", "sense": "경문을 가져다 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018166", "sense": "병들었을 때 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018177", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018184", "sense": "눈으로 보니 (먼 나라가 되다)", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018220", "sense": "달이 뜨는 것을 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018239", "sense": "여산을 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018285", "sense": "꽃을 구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018301", "sense": "은이 검게 변하는지 살피다", "pred": "undecided", "reading": "", "why": "視·살핌 뜻. 뜻 구별이 없음"}
+{"id": "D018353", "sense": "(장차 그리됨을) 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018376", "sense": "반쯤 졸며 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D018469", "sense": "불화를 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018505", "sense": "곧 보게 되리라(行將見)", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018561", "sense": "냉정히 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018570", "sense": "책을 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018577", "sense": "눈을 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018629", "sense": "(조서를) 다투어 부축받으며 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D018640", "sense": "(조서 초안을) 살펴보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018667", "sense": "구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018669", "sense": "가까이서 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018737", "sense": "서로 보던 날", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018739", "sense": "사람들이 다투어 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018762", "sense": "남을 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018780", "sense": "일어나 해를 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018857", "sense": "그대 보라", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018912", "sense": "돌아보아 북두를 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018922", "sense": "보기를 바라다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018929", "sense": "들을 수 있겠는가", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D018930", "sense": "곧 보게 되다(달이 차가는 것을)", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018937", "sense": "바둑 두는 것을 구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018955", "sense": "차마 보지 못하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018968", "sense": "산을 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D018985", "sense": "시녀의 노래를 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019007", "sense": "산꽃을 구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019014", "sense": "개구리 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019017", "sense": "그를 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019037", "sense": "꽃을 구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019046", "sense": "문득 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019079", "sense": "솔바람 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019199", "sense": "온종일 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019244", "sense": "늘 보아 오다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019268", "sense": "(역전을) 근래 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019366", "sense": "일어나 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019407", "sense": "도안으로 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019440", "sense": "다만 보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019464", "sense": "자세히 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019544", "sense": "은촛대를 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019599", "sense": "몸을 (대장장이의 거푸집에) 맡기다(聽任)", "pred": "仄", "reading": "他定", "why": "去聲 「待也」·聽從·聽任 계열. 맡기고 따른다는 뜻이라 귀로 듣는 뜻이 아님"}
+{"id": "D019622", "sense": "취해서 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019696", "sense": "봉화를 살펴야 하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019708", "sense": "신발 소리를 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019737", "sense": "부질없이 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019758", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019814", "sense": "꽃구경(하는 벗)", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019854", "sense": "(경서 읽는 소리를) 듣고자 하다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019882", "sense": "풍월을 구경하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D019893", "sense": "누워서 종소리를 듣다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019896", "sense": "식구가 들어도 슬프다", "pred": "undecided", "reading": "", "why": "聆 뜻. 平·去 모두 「聆也」"}
+{"id": "D019986", "sense": "보니 곧 지려 하다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}
+{"id": "D020000", "sense": "자세히 바라보다", "pred": "undecided", "reading": "", "why": "視 뜻. 뜻 구별이 없음"}

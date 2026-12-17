@@ -1,0 +1,98 @@
+{"id": "E015301", "sense": "부정 부사(아니다)", "pred": "undecided", "reading": "", "why": "甫鳩·方久·分勿 세 독음이 모두 「弗也」라서 부정사의 뜻으로는 독음이 갈리지 않는다"}
+{"id": "E015302", "sense": "동사: 편지를 봉하다", "pred": "平", "reading": "府容", "why": "봉하다·봉토의 封은 平聲 府容이다. 去聲 方用은 「又方容切」뿐이라 따로 붙은 뜻이 없다"}
+{"id": "E015303", "sense": "동사: 그만두다(송영을 그치다)", "pred": "仄", "reading": "薄蟹", "why": "薄蟹의 釋義가 「止也休也」로 그치다는 뜻과 맞는다"}
+{"id": "E015304", "sense": "동사: 봉함하다(緘封)", "pred": "平", "reading": "府容", "why": "봉하다는 동사이므로 平聲 府容이다"}
+{"id": "E015305", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」라 뜻으로 가를 수 없다"}
+{"id": "E015306", "sense": "명사: 시권(두루마리)", "pred": "仄", "reading": "居倦", "why": "書卷·詩卷처럼 명사로 쓰인 卷은 去聲으로 읽는 것이 일반 破讀 관례다"}
+{"id": "E015307", "sense": "조동사: ~해야 한다·바라다", "pred": "仄", "reading": "於笑", "why": "於笑의 釋義 「約也」 계열에서 요구·당위의 뜻이 나오므로 去聲이다. 平聲 於霄는 허리(腰)라는 뜻이다"}
+{"id": "E015308", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음 모두 「弗也」로 뜻이 같다"}
+{"id": "E015309", "sense": "형용사: 가볍다", "pred": "平", "reading": "去盈", "why": "釋義가 「輕重」인 平聲 독음이다. 去聲은 따로 붙은 뜻이 없다"}
+{"id": "E015310", "sense": "명사: 능의 봉분(장례)", "pred": "平", "reading": "府容", "why": "봉분·봉토라는 명사이므로 平聲 府容이다(신뢰도 보통)"}
+{"id": "E015311", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015312", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015313", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015314", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015315", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015316", "sense": "부정 부사(百不能)", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015317", "sense": "명사: 어버이·친족(崇親)", "pred": "平", "reading": "七人", "why": "「愛也近也」의 親이다. 去聲 七遴은 親家에만 쓴다"}
+{"id": "E015318", "sense": "동사: 말고 펴다(卷舒)", "pred": "仄", "reading": "居轉", "why": "居轉의 釋義가 바로 「卷舒」다"}
+{"id": "E015319", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015320", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015321", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015322", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015324", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015325", "sense": "명사: 친척(親朋)", "pred": "平", "reading": "七人", "why": "친족이라는 뜻이므로 平聲이다. 去聲은 親家에만 쓴다"}
+{"id": "E015326", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015327", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015328", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015329", "sense": "부사: 가벼이", "pred": "平", "reading": "去盈", "why": "가볍다·가벼이(輕重의 輕)라는 뜻이다. 去聲은 따로 붙은 뜻이 없다"}
+{"id": "E015330", "sense": "명사: 선(불교 선정)", "pred": "平", "reading": "市連", "why": "「靜也」로 禪定의 뜻이다. 去聲 時戰은 封禪·禪讓에 쓴다"}
+{"id": "E015331", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015332", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015333", "sense": "부정 부사(豈不)", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015334", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015335", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015336", "sense": "동사: 파면하다", "pred": "仄", "reading": "皮彼", "why": "釋義 「遣有罪」·「止也」가 모두 仄聲이라, 파직의 뜻이면 仄聲이다"}
+{"id": "E015337", "sense": "동사: 쓰다듬다(摩挲)", "pred": "平", "reading": "莫婆", "why": "문지르고 쓰다듬는다는 뜻이 「研摩」 계열이다. 去聲 摸臥는 「按摩」다"}
+{"id": "E015338", "sense": "동사: 발을 걷다(捲)", "pred": "仄", "reading": "居轉", "why": "말아 올린다는 卷舒의 뜻이므로 上聲 居轉이다"}
+{"id": "E015339", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015340", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015341", "sense": "형용사: 가볍다", "pred": "平", "reading": "去盈", "why": "輕重의 輕이다"}
+{"id": "E015342", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015343", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015344", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015345", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015346", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015347", "sense": "조동사: ~하고자 하다·해야 한다", "pred": "仄", "reading": "於笑", "why": "요구·당위의 要이므로 去聲이다. 平聲은 허리라는 뜻이다"}
+{"id": "E015348", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015349", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015350", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015351", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015352", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015353", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015354", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015355", "sense": "형용사: 굽이진(迴塘)", "pred": "仄", "reading": "胡對", "why": "굽어 도는 못이라는 뜻이 胡對의 「曲也」와 맞는다. 平聲은 「還也」(돌아오다)다(신뢰도 보통)"}
+{"id": "E015356", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015357", "sense": "형용사: 가물어 말려 오그라들다(焦卷)", "pred": "平", "reading": "巨員", "why": "오그라든다는 뜻이 巨員의 「曲也」와 맞는다"}
+{"id": "E015358", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015359", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015360", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015361", "sense": "형용사: 가볍고 밝다", "pred": "平", "reading": "去盈", "why": "輕重의 輕이다"}
+{"id": "E015362", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015364", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015365", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015366", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015367", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015368", "sense": "동사: 말리고 펴지다(卷舒)", "pred": "仄", "reading": "居轉", "why": "居轉의 釋義가 「卷舒」다"}
+{"id": "E015369", "sense": "동사: 올라타다", "pred": "平", "reading": "渠羈", "why": "「跨馬也」, 곧 올라탄다는 동사다. 去聲 奇寄는 騎乘(탈것·기병)이다"}
+{"id": "E015370", "sense": "명사: 책(開卷)", "pred": "仄", "reading": "居倦", "why": "書卷이라는 명사이므로 去聲으로 읽는 것이 일반 破讀 관례다"}
+{"id": "E015371", "sense": "동사: 덮어 감싸다(籠罩)", "pred": "undecided", "reading": "", "why": "평성 盧紅(명사 火籠)과 상성 力董(「竹器」) 모두 동사 籠罩의 뜻을 가르지 않는다"}
+{"id": "E015372", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015373", "sense": "부사: 몸소", "pred": "平", "reading": "七人", "why": "「近也·至也」 계열이다. 去聲은 親家에만 쓴다"}
+{"id": "E015374", "sense": "명사: 돈", "pred": "平", "reading": "昨仙", "why": "釋義 「錢泉也」다. 上聲 即淺은 농기구 錢銚다"}
+{"id": "E015375", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015376", "sense": "명사: 어버이·가족", "pred": "平", "reading": "七人", "why": "친족이라는 뜻이다. 去聲은 親家에만 쓴다"}
+{"id": "E015377", "sense": "명사: 돈", "pred": "平", "reading": "昨仙", "why": "화폐라는 뜻이다. 上聲은 농기구다"}
+{"id": "E015378", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015379", "sense": "부정 부사(老不侯)", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015380", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015381", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015382", "sense": "조동사: ~하고자 하다", "pred": "仄", "reading": "於笑", "why": "바라고 요구한다는 要이므로 去聲이다. 平聲은 허리라는 뜻이다"}
+{"id": "E015383", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015384", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015385", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015386", "sense": "양사: 번(幾迴)", "pred": "平", "reading": "戶恢", "why": "횟수라는 뜻은 「還也」(돌아옴·되풀이)에서 나왔다. 去聲은 「曲也」다"}
+{"id": "E015387", "sense": "동사: 되다·하다(若爲, 어찌)", "pred": "平", "reading": "薳支", "why": "作·造의 爲다. 去聲 于僞는 「助也」(위하여)다"}
+{"id": "E015388", "sense": "부사: 가벼이(輕議)", "pred": "平", "reading": "去盈", "why": "輕重의 輕에서 나온 부사다"}
+{"id": "E015389", "sense": "형용사: 가볍다", "pred": "平", "reading": "去盈", "why": "輕重의 輕이다"}
+{"id": "E015390", "sense": "형용사: 가벼운(輕傳, 가벼운 역거)", "pred": "平", "reading": "去盈", "why": "輕重의 輕이다"}
+{"id": "E015391", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015392", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015393", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015394", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015395", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015396", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015397", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015398", "sense": "명사: 어버이", "pred": "平", "reading": "七人", "why": "어버이라는 뜻이다. 去聲은 親家에만 쓴다"}
+{"id": "E015399", "sense": "부정 부사", "pred": "undecided", "reading": "", "why": "세 독음의 釋義가 모두 「弗也」다"}
+{"id": "E015400", "sense": "명사: 선(禪版, 좌선용 판)", "pred": "平", "reading": "市連", "why": "禪定의 禪이다. 去聲은 封禪·禪讓에 쓴다"}

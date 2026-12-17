@@ -1,0 +1,19 @@
+# 로컬 설정(개인 경로)
+config.local.toml
+# 실행 결과
+/runs/
+# 문헌(z-library 등) — 로컬에만
+/references/
+*.pdf
+*.epub
+# 세션 기록(작업 대화 요약·인수 문서) — 로컬에만
+/docs/history/
+# 판정 실행 때의 사용량 기록 — 재현에 필요 없음
+claude_usage*.json
+# 환경·캐시
+.venv/
+__pycache__/
+*.pyc
+cache/
+.env
+.claude/

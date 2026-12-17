@@ -1,0 +1,97 @@
+{"id": "E000730", "char": "看", "sense": "~으로 보다(여기다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "平 苦寒은 視也이고 去 苦旰은 又苦干切이라는 상호 참조뿐이어서 두 독음의 뜻이 같다. 뜻으로 가를 수 없다"}
+{"id": "E001336", "char": "看", "sense": "~으로 보다(여기다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "두 독음 모두 視也이고, 看에는 품사나 뜻에 따른 破讀 관례가 없다"}
+{"id": "E001708", "char": "看", "sense": "꽃 지는 것을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "보다(視)의 뜻에 두 독음이 함께 쓰여 뜻으로 정해지지 않는다"}
+{"id": "E003076", "char": "看", "sense": "꽃구경하다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也 한 뜻에 平과 去가 함께 있다"}
+{"id": "E003145", "char": "聽", "sense": "관아 북소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 平 他丁과 去 他定 양쪽 釋義에 다 있다. 去聲 고유의 待·謀(聽從·任聽) 뜻이 아니다"}
+{"id": "E003257", "char": "聽", "sense": "여울 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "듣다(聆)는 두 독음에 공통이다"}
+{"id": "E003397", "char": "看", "sense": "다 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E003592", "char": "看", "sense": "머리털을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E003607", "char": "看", "sense": "곧 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E003854", "char": "看", "sense": "앉아서 바라보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E003939", "char": "看", "sense": "꽃이 다 피는 것을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E003965", "char": "看", "sense": "그려서 보다(보게 하다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E004049", "char": "看", "sense": "길 가는 사람이 보게 하다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E004080", "char": "看", "sense": "서로 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E004145", "char": "看", "sense": "돌아보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E004488", "char": "看", "sense": "서로 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E004534", "char": "看", "sense": "보다(지켜보다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E004833", "char": "看", "sense": "사람들이 구경하다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E006115", "char": "看", "sense": "두루 구경하다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E006365", "char": "聽", "sense": "그윽이 듣다(들음)", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이고, 待·謀의 뜻이 아니다"}
+{"id": "E006552", "char": "看", "sense": "누워서 산을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E006597", "char": "看", "sense": "부질없이 바라보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E006991", "char": "看", "sense": "누워서 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E007184", "char": "聽", "sense": "젖 달라는 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E007352", "char": "看", "sense": "보아도 싫증 나지 않다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E007395", "char": "看", "sense": "그대여 보라", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E007419", "char": "看", "sense": "華山을 바라보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E007503", "char": "聽", "sense": "梁州 곡을 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E007569", "char": "看", "sense": "그것을 보다(지켜보다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E007678", "char": "聽", "sense": "그대 시구를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E007852", "char": "看", "sense": "꽃구경하다(看花眼)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E008037", "char": "看", "sense": "처음 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E009314", "char": "聽", "sense": "샘물 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E009470", "char": "聽", "sense": "누워서 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E009668", "char": "看", "sense": "돌아보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E010353", "char": "看", "sense": "그대여 보라", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E010367", "char": "看", "sense": "앉아서 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E010510", "char": "聽", "sense": "두견 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E010517", "char": "看", "sense": "바라보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E011072", "char": "看", "sense": "베개에 기대어 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E011654", "char": "聽", "sense": "노래를 듣는 듯하다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E011679", "char": "聽", "sense": "길이 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E012100", "char": "看", "sense": "다 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E012279", "char": "看", "sense": "보기에", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E012405", "char": "聽", "sense": "밤비 소리를 즐겨 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E012410", "char": "看", "sense": "보고 또 보다(뒤쪽 看)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E013200", "char": "看", "sense": "그대를 보다(살피다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E013349", "char": "看", "sense": "비석을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E013454", "char": "聽", "sense": "惠子가 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E013695", "char": "看", "sense": "조수를 구경하다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E013892", "char": "看", "sense": "그를 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E014192", "char": "看", "sense": "앉아서 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E014412", "char": "看", "sense": "실컷 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E014986", "char": "看", "sense": "옛 벗에게 보이다(보게 하다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E015323", "char": "聽", "sense": "바람 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E015363", "char": "看", "sense": "해 보다(시험 삼아 보다)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也 계열로 두 독음의 뜻이 같다"}
+{"id": "E015980", "char": "看", "sense": "봄술을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E016091", "char": "聽", "sense": "손가락 위에서 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E016460", "char": "看", "sense": "도리어 산의 달을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E016607", "char": "看", "sense": "보라", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E016632", "char": "聽", "sense": "뭇사람이 듣는 바(들음)", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이고, 待·謀의 뜻이 아니다"}
+{"id": "E016893", "char": "看", "sense": "자세히 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E016950", "char": "聽", "sense": "듣게 하다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E017144", "char": "看", "sense": "자세히 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E017170", "char": "看", "sense": "~으로 여기다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E017225", "char": "聽", "sense": "거문고를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E017295", "char": "看", "sense": "잘못 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E017544", "char": "看", "sense": "안장에 오르는 것을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E017809", "char": "看", "sense": "살펴보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E018338", "char": "看", "sense": "서리 달을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E018544", "char": "看", "sense": "서로 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E019262", "char": "看", "sense": "늘 바라보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E019908", "char": "聽", "sense": "시내 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E020885", "char": "看", "sense": "살펴보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E021071", "char": "看", "sense": "그림을 보다(뒤쪽 看)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E021257", "char": "聽", "sense": "지겹도록 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E021371", "char": "看", "sense": "~으로 여기다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E021631", "char": "看", "sense": "맛보아 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也 계열로 두 독음의 뜻이 같다"}
+{"id": "E021768", "char": "看", "sense": "책을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E021778", "char": "看", "sense": "달을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E021988", "char": "聽", "sense": "여울 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E022353", "char": "聽", "sense": "들을 줄 알다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E022548", "char": "聽", "sense": "귀 기울여 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E022611", "char": "看", "sense": "~으로 여겨 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E022980", "char": "看", "sense": "만인이 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E023688", "char": "看", "sense": "보기에 지치다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E023705", "char": "聽", "sense": "듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E023743", "char": "看", "sense": "곧 보게 되다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E024376", "char": "看", "sense": "물가에서 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E024662", "char": "聽", "sense": "외는 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E024829", "char": "看", "sense": "앉아서 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E024900", "char": "聽", "sense": "닭 우는 소리를 듣다", "pred": "undecided", "reading": "他丁/他定", "why": "聆也가 두 독음에 공통이다"}
+{"id": "E025060", "char": "看", "sense": "사람을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E025812", "char": "看", "sense": "(처리해) 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也 계열로 두 독음의 뜻이 같다"}
+{"id": "E025849", "char": "看", "sense": "보고 또 보다(앞쪽 看)", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E025850", "char": "看", "sense": "눈으로 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}
+{"id": "E026688", "char": "看", "sense": "~하는 것을 보다", "pred": "undecided", "reading": "苦寒/苦旰", "why": "視也로 두 독음의 뜻이 같다"}

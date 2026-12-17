@@ -1,0 +1,100 @@
+{"id": "D010534", "char": "看", "sense": "곧 보게 되다(볼 것이다)", "pred": "undecided", "reading": "", "why": "平 視也·去 又苦干切로 뜻 구별 없음. 「보다」 뜻은 두 독음 공통"}
+{"id": "D010540", "char": "看", "sense": "올려다보다", "pred": "undecided", "reading": "", "why": "시각 동사 「보다」. 平去 釋義 동일"}
+{"id": "D010546", "char": "看", "sense": "다시 보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 뜻 같음"}
+{"id": "D010549", "char": "看", "sense": "돌아보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 뜻 구별 없음"}
+{"id": "D010656", "char": "看", "sense": "그대 보라", "pred": "undecided", "reading": "", "why": "「보다」 명령. 두 독음 공통 뜻"}
+{"id": "D010666", "char": "看", "sense": "다투어 구경하다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 釋義 동일"}
+{"id": "D010852", "char": "聽", "sense": "귀 기울여 듣다", "pred": "undecided", "reading": "", "why": "平 聆也, 去에도 聆也가 있어 「듣다」로는 가를 수 없음"}
+{"id": "D010870", "char": "聽", "sense": "꿩 우는 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 모두 聆也"}
+{"id": "D010895", "char": "看", "sense": "구름을 바라보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D010920", "char": "看", "sense": "물 흐르는 것을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D010967", "char": "看", "sense": "멀리서 보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D010996", "char": "聽", "sense": "스님의 강론을 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 모두 聆也"}
+{"id": "D011013", "char": "看", "sense": "보시라(보기를 청함)", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D011026", "char": "看", "sense": "다투어 구경하다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D011094", "char": "聽", "sense": "내 말을 따라 주지 않다(聽從)", "pred": "仄", "reading": "他定", "why": "「따르다·받아들이다」는 聆과 다른 뜻이고, 他定切 釋義 待也·謀也 계열 및 聽從=去聲 관례"}
+{"id": "D011122", "char": "聽", "sense": "가지 위 바람 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」. 두 독음 모두 聆也"}
+{"id": "D011126", "char": "聽", "sense": "솔바람 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 공통"}
+{"id": "D011240", "char": "看", "sense": "취해서 보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D011285", "char": "聽", "sense": "쟁 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」. 두 독음 공통 聆也"}
+{"id": "D011361", "char": "看", "sense": "앉아서 지켜보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D011403", "char": "聽", "sense": "자세히 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 공통"}
+{"id": "D011434", "char": "看", "sense": "곧 보게 되다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D011447", "char": "看", "sense": "눈 비비고 지켜보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D011543", "char": "看", "sense": "보러 가다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D011594", "char": "看", "sense": "보아도 보이지 않다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D011683", "char": "聽", "sense": "듣다(평생 들을 몫)", "pred": "undecided", "reading": "", "why": "「듣다」. 平去 모두 聆也"}
+{"id": "D011685", "char": "聽", "sense": "봄비 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 공통"}
+{"id": "D011734", "char": "聽", "sense": "듣다(듣는 가운데)", "pred": "undecided", "reading": "", "why": "「듣다」. 平去 공통 聆也"}
+{"id": "D011769", "char": "看", "sense": "산을 바라보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D011803", "char": "看", "sense": "보다(보아도 질리지 않다)", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D011825", "char": "聽", "sense": "원숭이 우는 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」. 두 독음 공통"}
+{"id": "D011835", "char": "聽", "sense": "호가 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 공통"}
+{"id": "D011846", "char": "看", "sense": "~으로 여기다(보다)", "pred": "undecided", "reading": "", "why": "「여기다」도 視의 확장. 『廣韻』 두 독음에 뜻 구별 없음"}
+{"id": "D011848", "char": "看", "sense": "보게 되다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D011886", "char": "看", "sense": "보건대", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D011889", "char": "看", "sense": "읽어 보다", "pred": "undecided", "reading": "", "why": "「보다·읽다」. 두 독음 공통"}
+{"id": "D011917", "char": "聽", "sense": "옛 노래를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 공통"}
+{"id": "D011920", "char": "聽", "sense": "다듬이 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」. 두 독음 공통 聆也"}
+{"id": "D011937", "char": "看", "sense": "보다(보기에 지치다)", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012013", "char": "看", "sense": "달빛을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D012029", "char": "看", "sense": "보게 되다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012055", "char": "看", "sense": "해시계 그림자를 보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D012074", "char": "看", "sense": "구름을 바라보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D012099", "char": "看", "sense": "보다(조회에서 물러나 보다)", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012216", "char": "看", "sense": "책을 읽다", "pred": "undecided", "reading": "", "why": "「보다·읽다」. 두 독음 공통"}
+{"id": "D012472", "char": "看", "sense": "문득 보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D012476", "char": "聽", "sense": "송사를 맡아 처리하다(聽訟)", "pred": "仄", "reading": "他定", "why": "聽訟은 귀로 듣는 聆이 아니라 「처리해 판결하다」로, 聽政·聽訟을 去聲으로 읽는 관례와 他定切 謀也 계열"}
+{"id": "D012488", "char": "看", "sense": "바라보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012580", "char": "聽", "sense": "비둘기 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 공통"}
+{"id": "D012583", "char": "看", "sense": "보라(내가 돌다리 건너는 것을)", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D012600", "char": "看", "sense": "꿈속에서 보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D012607", "char": "看", "sense": "보다(초나라 깨뜨리는 것을)", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012612", "char": "看", "sense": "바다 물결을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D012627", "char": "聽", "sense": "듣다(처음 듣다)", "pred": "undecided", "reading": "", "why": "「듣다」. 平去 모두 聆也"}
+{"id": "D012638", "char": "看", "sense": "보다(보게 빌려주다)", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012663", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D012693", "char": "聽", "sense": "신발 소리를 듣다(聽履)", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 공통"}
+{"id": "D012785", "char": "看", "sense": "봄을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012787", "char": "看", "sense": "다 바라보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D012789", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D012800", "char": "看", "sense": "꽃을 구경하다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012802", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D012818", "char": "看", "sense": "모를 둘러보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D012828", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D012832", "char": "聽", "sense": "수레 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 공통"}
+{"id": "D012872", "char": "聽", "sense": "피리 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」. 두 독음 공통"}
+{"id": "D012882", "char": "看", "sense": "실컷 읽다", "pred": "undecided", "reading": "", "why": "「보다·읽다」. 平去 동일"}
+{"id": "D012991", "char": "聽", "sense": "매미 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 공통"}
+{"id": "D013022", "char": "看", "sense": "물고기 뛰는 것을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D013119", "char": "聽", "sense": "듣다(괴이한 일도 듣다)", "pred": "undecided", "reading": "", "why": "「듣다」. 平去 모두 聆也"}
+{"id": "D013123", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D013131", "char": "聽", "sense": "솔바람 소리를 실컷 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 공통"}
+{"id": "D013157", "char": "看", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D013272", "char": "聽", "sense": "귀 기울여 듣다", "pred": "undecided", "reading": "", "why": "「듣다」. 平去 공통 聆也"}
+{"id": "D013353", "char": "看", "sense": "눈을 구경하다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D013359", "char": "聽", "sense": "빗소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 공통"}
+{"id": "D013383", "char": "看", "sense": "서로 바라보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D013402", "char": "看", "sense": "칼집을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D013424", "char": "看", "sense": "보니 ~이 되다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D013502", "char": "看", "sense": "눈 씻고 보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D013529", "char": "看", "sense": "~으로 여기다(보다)", "pred": "undecided", "reading": "", "why": "「여기다」도 視의 확장. 두 독음 뜻 구별 없음"}
+{"id": "D013550", "char": "看", "sense": "보다(후대가 보다)", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D013588", "char": "看", "sense": "다투어 구경하다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D013613", "char": "看", "sense": "누워서 보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D013639", "char": "看", "sense": "보다(줄지은 것을 보다)", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D013654", "char": "聽", "sense": "거문고 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 공통"}
+{"id": "D013683", "char": "看", "sense": "자세히 보다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D013721", "char": "看", "sense": "꽃을 구경하다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D013767", "char": "看", "sense": "보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D013883", "char": "看", "sense": "보다(노 저어 가는 것을)", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D013986", "char": "聽", "sense": "꾀꼬리 소리를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 平去 공통"}
+{"id": "D014021", "char": "看", "sense": "약초밭을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D014039", "char": "看", "sense": "꽃을 보다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D014057", "char": "看", "sense": "보다(후인이 읽다)", "pred": "undecided", "reading": "", "why": "「보다·읽다」. 뜻 구별 없음"}
+{"id": "D014075", "char": "看", "sense": "보다(그대가 왕실을 말하는 것을)", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D014076", "char": "聽", "sense": "그대의 노래를 듣다", "pred": "undecided", "reading": "", "why": "「듣다」(聆). 두 독음 공통"}
+{"id": "D014130", "char": "看", "sense": "시험해 보다(귀먹었는지 보다)", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}
+{"id": "D014133", "char": "看", "sense": "서로 보다", "pred": "undecided", "reading": "", "why": "「보다」. 平去 동일"}
+{"id": "D014190", "char": "看", "sense": "구경하다", "pred": "undecided", "reading": "", "why": "「보다」. 두 독음 공통"}
+{"id": "D014206", "char": "看", "sense": "늘 보아 오다", "pred": "undecided", "reading": "", "why": "「보다」. 뜻 구별 없음"}

@@ -1,0 +1,7 @@
+# 이 파일을 config.local.toml 로 복사하고 경로를 자기 환경에 맞게 고친다.
+# config.local.toml 은 커밋하지 않는다(.gitignore).
+
+[paths]
+# 원천 자료 폴더: chinese-poetry, kanripo, yunshu, variants/cjkvi-variants 등이 들어 있다.
+# 자료 출처와 라이선스는 docs/DATA_SOURCES.md 를 본다.
+prosody_src = "D:/data/prosody_src"
